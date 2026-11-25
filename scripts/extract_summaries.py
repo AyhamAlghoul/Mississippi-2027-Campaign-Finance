@@ -29,7 +29,7 @@ def parse_summary(text):
         if "JAN" in line and "CASH ON HAND" in line:
             amounts= extract_amounts(line)
             if len(amounts)==1:
-                summary["beginning_balance"]= amounts[0]
+                summary["beginning_cash"]= amounts[0]
         elif "TOTAL AMT OF CONTRIBUTIONS" in line:
             amounts= extract_amounts(line)
             if len(amounts)==3:
@@ -39,16 +39,16 @@ def parse_summary(text):
         elif "TOTAL AMT OF DISBURSEMENTS" in line:
             amounts= extract_amounts(line)
             if len(amounts)==3:
-                summary["itemized_disembursements"]= amounts[0]
-                summary["nonitemized_disembursements"]= amounts[1]
-                summary["total_disembursements"]= amounts[2]
+                summary["itemized_disbursements"]= amounts[0]
+                summary["nonitemized_disbursements"]= amounts[1]
+                summary["total_disbursements"]= amounts[2]
         elif "DEC" in line and "CASH ON HAND" in line:
             amounts=extract_amounts(line)
             if len(amounts)==1:
                 summary["ending_cash"]= amounts[0]
     return summary
 def validate_summary(summary):
-    required_fields= ["beginning_balance", "itemized_contributions",
+    required_fields= ["beginning_cash", "itemized_contributions",
                       "nonitemized_contributions", "total_contributions",
                       "itemized_disbursements", "nonitemized_disbursements",
                       "total_disbursements", "ending_cash"]
@@ -60,7 +60,7 @@ def validate_summary(summary):
     disbursements_valid= (summary["itemized_disbursements"]
                          + summary["nonitemized_disbursements"]
                         - summary["total_disbursements"]==0)
-    cash_valid= (summary["beginning_balance"] + summary["total_contributions"]
+    cash_valid= (summary["beginning_cash"] + summary["total_contributions"]
                 - summary["total_disbursements"] - summary["ending_cash"]==0)
     return contributions_valids and disbursements_valid and cash_valid
 
