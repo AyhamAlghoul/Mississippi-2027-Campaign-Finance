@@ -28,3 +28,25 @@ itemized_disembursements = numeric_amounts[4]
 nonitemized_disembursements = numeric_amounts[5]
 total_disembursements= numeric_amounts[6]
 ending_cash= numeric_amounts[7]
+
+summary= {
+    "candidate": "Shad White",
+    "year": "2025",
+    "beginning_balance": beginning_balance,
+    "itemized_contributions": itemized_contributions,
+    "nonitemized_contributions": nonitemized_contributions,
+    "total_contributions": total_contributions,
+    "itemized_disembursements": itemized_disembursements,
+    "nonitemized_disembursements": nonitemized_disembursements,
+    "total_disembursements": total_disembursements,
+    "ending_cash": ending_cash
+}
+print(summary)
+
+contribution_valid= round(itemized_contributions + nonitemized_contributions
+                          -total_contributions,2)==0
+disembursements_valid= round(itemized_disembursements+nonitemized_disembursements
+                             -total_disembursements,2)==0
+cash_valid= round(beginning_balance + total_contributions-total_disembursements
+                  -ending_cash,2)==0
+print(contribution_valid, disembursements_valid, cash_valid)
