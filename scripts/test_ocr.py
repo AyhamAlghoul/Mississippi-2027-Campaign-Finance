@@ -24,9 +24,9 @@ beginning_balance=numeric_amounts[0]
 itemized_contributions= numeric_amounts[1]
 nonitemized_contributions= numeric_amounts[2]
 total_contributions = numeric_amounts[3]
-itemized_disembursements = numeric_amounts[4]
-nonitemized_disembursements = numeric_amounts[5]
-total_disembursements= numeric_amounts[6]
+itemized_disbursements = numeric_amounts[4]
+nonitemized_disbursements = numeric_amounts[5]
+total_disbursements= numeric_amounts[6]
 ending_cash= numeric_amounts[7]
 
 summary= {
@@ -36,17 +36,17 @@ summary= {
     "itemized_contributions": itemized_contributions,
     "nonitemized_contributions": nonitemized_contributions,
     "total_contributions": total_contributions,
-    "itemized_disembursements": itemized_disembursements,
-    "nonitemized_disembursements": nonitemized_disembursements,
-    "total_disembursements": total_disembursements,
+    "itemized_disbursements": itemized_disbursements,
+    "nonitemized_disbursements": nonitemized_disbursements,
+    "total_disbursements": total_disbursements,
     "ending_cash": ending_cash
 }
 print(summary)
 
 contribution_valid= round(itemized_contributions + nonitemized_contributions
                           -total_contributions,2)==0
-disembursements_valid= round(itemized_disembursements+nonitemized_disembursements
-                             -total_disembursements,2)==0
-cash_valid= round(beginning_balance + total_contributions-total_disembursements
+disbursements_valid= round(itemized_disbursements+nonitemized_disbursements
+                             -total_disbursements,2)==0
+cash_valid= round(beginning_balance + total_contributions-total_disbursements
                   -ending_cash,2)==0
-print(contribution_valid, disembursements_valid, cash_valid)
+print(contribution_valid, disbursements_valid, cash_valid)
