@@ -47,3 +47,41 @@ def parse_summary(text):
             if len(amounts)==1:
                 summary["ending_cash"]= amounts[0]
     return summary
+def validate_summary(summary):
+    required_fields= ["beginning_balance", "itemized_contributions",
+                      "nonitemized_contributions", "total_contributions",
+                      "itemized_disbursements", "nonitemized_disbursements",
+                      "total_disbursements", "ending_cash"]
+    if not all(field in summary for field in required_fields):
+        return False
+    contributions_valids= (summary["itemized_contributions"]
+                           + summary["nonitemized_contributions"]
+                          - summary["total_contributions"]==0)
+    disbursements_valid= (summary["itemized_disbursements"]
+                         + summary["nonitemized_disbursements"]
+                        - summary["total_disbursements"]==0)
+    cash_valid= (summary["beginning_balance"] + summary["total_contributions"]
+                - summary["total_disbursements"] - summary["ending_cash"]==0)
+    return contributions_valids and disbursements_valid and cash_valid
+
+results=[]
+image_files= sorted(image_folder.glob("*.png"))
+for image_path in image_files:
+    candidate, year= image_path.stem.rsplit("_",1)
+    text= extract_text(image_path)
+    summary= parse_summary(text)
+    summary["candidate"]= candidate
+    summary["year"]= int(year)
+    summary["valid"]=validate_summary(summary)
+    summary["source_image"] = image_path.name
+    results.append(summary)
+    print(f"{candidate} | {year}| Valid: {summary['valid']}")
+
+df = pd.DataFrame(results)
+df=df.sort_values(["candidate", "year"])
+
+df.to_csv(output_folder/"filings.csv", index=False)
+
+print(df.to_string(index=False))
+print("\nReports processed:", len(df))
+print("Reports Validated:", df["valid"].sum())
