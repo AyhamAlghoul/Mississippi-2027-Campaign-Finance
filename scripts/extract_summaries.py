@@ -16,11 +16,17 @@ pytesseract.pytesseract.tesseract_cmd = (
 
 def extract_text(image_path):
     with Image.open(image_path) as image:
-        image = ImageOps.grayscale(image)
-        image= ImageOps.autocontrast(image)
-        image= image.filter(ImageFilter.MedianFilter(size=3))
-        text = pytesseract.image_to_string(image, config="--psm 6")
-    return text
+        original = image.copy()
+        enhanced = ImageOps.grayscale(image)
+        enhanced = ImageOps.autocontrast(enhanced)
+
+        filtered = enhanced.filter(
+            ImageFilter.MedianFilter(size=3))
+        texts = { "original": pytesseract.image_to_string(original, config="--psm 6"),
+            "enhanced": pytesseract.image_to_string( enhanced, config="--psm 6" ),
+            "filtered": pytesseract.image_to_string( filtered, config="--psm 6"  ),
+            "sparse": pytesseract.image_to_string( enhanced, config="--psm 11" ) }
+    return texts
 
 def extract_amounts(line):
     line = re.sub(r"(?<=\d)\s+(?=\.\d{2})", "", line)
@@ -71,6 +77,27 @@ def validate_summary(summary):
                 - summary["total_disbursements"] - summary["ending_cash"]==0)
     return contributions_valids and disbursements_valid and cash_valid
 
+def score_summary(summary):
+    score=len(summary)
+    if validate_summary(summary):
+        score+=10
+    return score
+
+def select_best_summary(texts):
+    best_score=-1
+    best_summary= {}
+    best_method= None
+
+    for method, text in texts.items():
+        summary= parse_summary(text)
+        score= score_summary(summary)
+
+        if score> best_score:
+            best_score= score
+            best_summary= summary
+            best_method= method
+    return best_summary, best_method
+
 results=[]
 image_files= sorted(image_folder.glob("*.png"))
 for image_path in image_files:
@@ -82,6 +109,7 @@ for image_path in image_files:
     summary["candidate"]= candidate
     summary["year"]= int(year)
     summary["valid"]=validate_summary(summary)
+    summary["score"]=score_summary(summary)
     summary["source_image"] = image_path.name
     results.append(summary)
     print(f"{candidate} | {year}| Valid: {summary['valid']}")
