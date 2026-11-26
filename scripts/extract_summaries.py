@@ -1,5 +1,5 @@
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageOps, ImageFilter
 from decimal import Decimal
 import pytesseract
 import pandas as pd
@@ -16,12 +16,17 @@ pytesseract.pytesseract.tesseract_cmd = (
 
 def extract_text(image_path):
     with Image.open(image_path) as image:
+        image = ImageOps.grayscale(image)
+        image= ImageOps.autocontrast(image)
+        image= image.filter(ImageFilter.MedianFilter(size=3))
         text = pytesseract.image_to_string(image, config="--psm 6")
     return text
 
 def extract_amounts(line):
-    amounts= re.findall(r"\$\s*([\d,]+\.\d{2})", line)
-    return [Decimal(amount.replace(",", "")) for amount in amounts]
+    line = re.sub(r"(?<=\d)\s+(?=\.\d{2})", "", line)
+    line = re.sub(r"(?<=\d),(?=\d{2}\b)", ".", line)
+    amounts = re.findall(r"\$?\s*([\d,]+\.\d{2})",line)
+    return [ Decimal(amount.replace(",", ""))for amount in amounts]
 
 def parse_summary(text):
     summary={}

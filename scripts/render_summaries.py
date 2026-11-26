@@ -15,7 +15,7 @@ for pdf_path in pdf_files:
 
     with fitz.open(pdf_path) as document:
         page = document[1]
-        pixmap= page.get_pixmap(matrix=fitz.Matrix(2,2))
+        pixmap= page.get_pixmap(matrix=fitz.Matrix(4,4))
         pixmap.save(output_path)
 
 print(f"Saved: {output_path.name}")
