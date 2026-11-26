@@ -102,17 +102,21 @@ results=[]
 image_files= sorted(image_folder.glob("*.png"))
 for image_path in image_files:
     candidate, year= image_path.stem.rsplit("_",1)
-    text= extract_text(image_path)
-    ocr_path= ocr_folder/f"{image_path.stem}.txt"
-    ocr_path.write_text(text,encoding="utf-8")
+    texts= extract_text(image_path)
+    for method, text in texts.items():
+        ocr_path= (ocr_folder/f"{image_path.stem}_{method}.txt")
+        ocr_path.write_text(text,encoding="utf-8")
+    summary, method= select_best_summary(texts)
     summary= parse_summary(text)
     summary["candidate"]= candidate
     summary["year"]= int(year)
     summary["valid"]=validate_summary(summary)
-    summary["score"]=score_summary(summary)
+    summary["ocr_method"]= method
     summary["source_image"] = image_path.name
     results.append(summary)
-    print(f"{candidate} | {year}| Valid: {summary['valid']}")
+    print(f"{candidate} | {year}|"
+          f"Method: {method} |"
+          f"Valid: {summary['valid']}")
 
 df = pd.DataFrame(results)
 df=df.sort_values(["candidate", "year"])
