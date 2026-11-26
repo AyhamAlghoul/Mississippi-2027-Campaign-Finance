@@ -1,11 +1,9 @@
-beginning_cash,itemized_contributions,nonitemized_contributions,total_contributions,itemized_disbursements,nonitemized_disbursements,total_disbursements,ending_cash,candidate,year,valid,source_image
-217089.60,124489.44,8793.92,133463.36,112119.22,400.39,112519.61,238033.35,Andy Gipson,2024,False,Andy Gipson_2024.png
-238033.35,69723.75,3744.22,73467.97,295037.99,145.04,295037.99,16463.33,Andy Gipson,2025,False,Andy Gipson_2025.png
-1803796.16,1282831.90,6512.38,1289344.28,532800.53,7049.70,539850.23,2553290.21,Lynn Fitch,2024,True,Lynn Fitch_2024.png
-2553290.21,1605222.19,9800.94,1615023.13,608505.90,6547.04,615052.94,3553260.40,Lynn Fitch,2025,True,Lynn Fitch_2025.png
-698761.15,32415.78,137.70,32553.48,87497.16,4918.79,92415.95,,Philip Gunn,2024,False,Philip Gunn_2024.png
-638898.68,84390.74,1.88,84392.62,125469.57,7190.14,132659.71,590631.59,Philip Gunn,2025,True,Philip Gunn_2025.png
-761.15,32415.78,137.70,32553.48,87497.16,4918.79,92415.95,638898.68,Phillip Gunn,2024,False,Phillip Gunn_2024.png
-,84390.74,1.88,84392.62,125469.57,7190.14,132659.71,590631.58,Phillip Gunn,2025,False,Phillip Gunn_2025.png
-,1145107.79,19801.70,1164909.49,,,,,Shad White,2024,False,Shad White_2024.png
-2941509.37,1048679.08,29516.99,1078196.07,216420.75,455.03,216875.78,3802829.66,Shad White,2025,True,Shad White_2025.png
+beginning_cash,itemized_contributions,nonitemized_contributions,total_contributions,itemized_disbursements,nonitemized_disbursements,total_disbursements,ending_cash,candidate,year,valid,ocr_method,source_image
+217089.60,124489.44,8793.92,133463.36,112119.22,400.39,112519.61,238033.35,Andy Gipson,2024,False,original,Andy Gipson_2024.png
+238033.35,69723.75,3744.22,73467.97,295037.99,145.04,295037.99,16463.33,Andy Gipson,2025,False,original,Andy Gipson_2025.png
+1803796.16,1282831.90,6512.38,1289344.28,532800.53,7049.70,539850.23,2553290.21,Lynn Fitch,2024,True,original,Lynn Fitch_2024.png
+2553290.21,1605222.19,9800.94,1615023.13,608505.90,6547.04,615052.94,3553260.40,Lynn Fitch,2025,True,original,Lynn Fitch_2025.png
+698761.15,32415.78,137.70,32553.48,87497.16,4918.79,92415.95,638898.68,Philip Gunn,2024,True,original,Philip Gunn_2024.png
+638898.68,84390.74,1.88,84392.62,125469.57,7190.14,132659.71,590631.59,Philip Gunn,2025,True,filtered,Philip Gunn_2025.png
+,1145107.79,19801.70,1164909.49,,,,,Shad White,2024,False,filtered,Shad White_2024.png
+2941509.37,1048679.08,29516.99,1078196.07,216420.75,455.03,216875.78,3802829.66,Shad White,2025,True,original,Shad White_2025.png

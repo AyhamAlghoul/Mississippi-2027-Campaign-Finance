@@ -29,6 +29,7 @@ def extract_text(image_path):
     return texts
 
 def extract_amounts(line):
+    line = re.sub(r"(?<=\d)\s+(?=,\d{3})", "", line)
     line = re.sub(r"(?<=\d)\s+(?=\.\d{2})", "", line)
     line = re.sub(r"(?<=\d),(?=\d{2}\b)", ".", line)
     amounts = re.findall(r"\$?\s*([\d,]+\.\d{2})",line)
@@ -107,7 +108,6 @@ for image_path in image_files:
         ocr_path= (ocr_folder/f"{image_path.stem}_{method}.txt")
         ocr_path.write_text(text,encoding="utf-8")
     summary, method= select_best_summary(texts)
-    summary= parse_summary(text)
     summary["candidate"]= candidate
     summary["year"]= int(year)
     summary["valid"]=validate_summary(summary)
