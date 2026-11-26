@@ -8,6 +8,8 @@ import re
 project_root = Path(__file__).resolve().parent.parent
 image_folder = project_root / "data" / "processed" /"summary_images"
 output_folder= project_root/"data"/"processed"
+ocr_folder = output_folder / "ocr_text"
+ocr_folder.mkdir(parents=True, exist_ok=True)
 
 pytesseract.pytesseract.tesseract_cmd = (
     r"C:\Program Files\Tesseract-OCR\tesseract.exe")
@@ -69,6 +71,8 @@ image_files= sorted(image_folder.glob("*.png"))
 for image_path in image_files:
     candidate, year= image_path.stem.rsplit("_",1)
     text= extract_text(image_path)
+    ocr_path= ocr_folder/f"{image_path.stem}.txt"
+    ocr_path.write_text(text,encoding="utf-8")
     summary= parse_summary(text)
     summary["candidate"]= candidate
     summary["year"]= int(year)
