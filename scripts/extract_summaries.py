@@ -35,6 +35,32 @@ def extract_amounts(line):
     amounts = re.findall(r"\$?\s*([\d,]+\.\d{2})",line)
     return [ Decimal(amount.replace(",", ""))for amount in amounts]
 
+def extract_cells(image_path):
+    regions = {
+        "beginning_cash": (1680, 420, 2000, 480),
+        "itemized_contributions": (975, 580, 1290, 640),
+        "nonitemized_contributions": (1320, 580, 1630, 640),
+        "total_contributions": (1680, 575, 2000, 635),
+        "itemized_disbursements": (975, 680, 1290, 735),
+        "nonitemized_disbursements": (1320, 680, 1630, 735),
+        "total_disbursements": (1680, 675, 2000, 730),
+        "ending_cash": (1680, 770, 2000, 830)}
+
+    summary = {}
+    with Image.open(image_path) as image:
+        if image.size != (2448, 3168):
+            return summary
+        for field, coordinates in regions.items():
+            cell = image.crop(coordinates)
+            cell = ImageOps.grayscale(cell)
+            cell = ImageOps.autocontrast(cell)
+            text = pytesseract.image_to_string(
+                cell, config="--psm 7 -c tessedit_char_whitelist=0123456789.,$")
+            amounts = extract_amounts(text)
+            if len(amounts) == 1:
+                summary[field] = amounts[0]
+    return summary
+
 def parse_summary(text):
     summary={}
     for line in text.splitlines():
@@ -78,6 +104,58 @@ def validate_summary(summary):
                 - summary["total_disbursements"] - summary["ending_cash"]==0)
     return contributions_valids and disbursements_valid and cash_valid
 
+def validation_details(summary):
+    required_fields = [
+        "beginning_cash",
+        "itemized_contributions",
+        "nonitemized_contributions",
+        "total_contributions",
+        "itemized_disbursements",
+        "nonitemized_disbursements",
+        "total_disbursements",
+        "ending_cash"]
+
+    missing_fields = [ field for field in required_fields if field not in summary]
+
+    details = {
+        "extraction_complete": len(missing_fields) == 0,
+        "missing_fields": ", ".join(missing_fields),
+        "contributions_difference": None,
+        "disbursements_difference": None,
+        "cash_difference": None,
+        "contributions_valid": None,
+        "disbursements_valid": None,
+        "cash_valid": None}
+
+    if missing_fields:
+        return details
+
+    details["contributions_difference"] = ( summary["itemized_contributions"]
+        + summary["nonitemized_contributions"] - summary["total_contributions"])
+
+    details["disbursements_difference"] = (
+        summary["itemized_disbursements"]
+        + summary["nonitemized_disbursements"]
+        - summary["total_disbursements"])
+
+    details["cash_difference"] = (
+        summary["beginning_cash"]
+        + summary["total_contributions"]
+        - summary["total_disbursements"]
+        - summary["ending_cash"]
+)
+
+    details["contributions_valid"] = (
+        details["contributions_difference"] == 0)
+
+    details["disbursements_valid"] = (
+        details["disbursements_difference"] == 0)
+
+    details["cash_valid"] = (
+        details["cash_difference"] == 0 )
+
+    return details
+
 def score_summary(summary):
     score=len(summary)
     if validate_summary(summary):
@@ -108,9 +186,15 @@ for image_path in image_files:
         ocr_path= (ocr_folder/f"{image_path.stem}_{method}.txt")
         ocr_path.write_text(text,encoding="utf-8")
     summary, method= select_best_summary(texts)
+    if len(summary)<8 and image_path.stem=="Shad White_2024":
+        cell_summary= extract_cells(image_path)
+        if len(cell_summary)==8 and validate_summary(cell_summary):
+            summary= cell_summary
+            method="cell_ocr"
     summary["candidate"]= candidate
     summary["year"]= int(year)
     summary["valid"]=validate_summary(summary)
+    summary.update(validation_details(summary))
     summary["ocr_method"]= method
     summary["source_image"] = image_path.name
     results.append(summary)
