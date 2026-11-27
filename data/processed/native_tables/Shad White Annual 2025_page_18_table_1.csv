@@ -1,0 +1,39 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,William,"Smith Jr
+,",,134OlympiaFields,Jackson,MS,39211,Children'sMedicalGroup,12/31/2025,"100000
+, .","100000
+, ."
+Individual,Tara,Ellis,,1722LindenPlace,Jackson,MS,39202,BalchandBingham,12/31/2025,"50000
+.","50000
+."
+Individual,Christian,Waddell,,3955GreentreePl,Jackson,MS,39211,Attorney,12/31/2025,"100000
+, .","100000
+, ."
+Individual,Anthony,Mattina,,3112ChathamRd,Diberville,MS,39540,Retired,12/31/2025,"50000
+.","50000
+."
+Individual,James,Morris,,POBox614,Webb,MS,38966,Farmer / Self-employed,12/31/2025,"50000
+.","50000
+."
+Individual,Bret,Allen,,117InglesideRd,Madison,MS,39110,Retired,12/31/2025,"50000
+.","50000
+."
+Individual,Linda,Sobley,,1104SobleyCampRd,Columbus,MS,39702,,12/31/2025,"25000
+.","25000
+."
+Individual,Joseph,Washburne,,152WildMdws,Hattiesburg,MS,39402,,12/31/2025,"25000
+.","25000
+."
+"Other:
+Interest
+Income",,,FirstCommercialBank,POBox12868,Jackson,MS,39236,N/A,12/31/2025,"1259650
+, .","2320373
+, ."
+,,,,,,,,TOTALITEMIZEDCONTRIBUTIONS,,"$ 104867908
+, , .","$ 104867908
+, , ."
+,,,,,,,,TOTAL NON-ITEMIZED CONTRIBUTIONS,,"$ 2951699
+, .",
+,,,,,,,,TOTALCONTRIBUTIONS,,"$ 107819607
+, , .",

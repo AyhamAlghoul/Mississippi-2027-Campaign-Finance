@@ -1,0 +1,169 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Corporation,,,"Eley McPherson Engineering, P .A
+.","POBox1196
+3063rdSt",Cleveland,MS,38732,N/A,2/28/2025,"50000
+.","50000
+."
+Individual,Pete,FisherIII,,334ERaceSt,RollingFork,MS,39159,JPFisherFarms,2/28/2025,"25000
+.","25000
+."
+LLC,,,"Cunningham CPA's, PLLC",PostOfficeBox675,Belzoni,MS,39038,CPA / Self-employed,2/28/2025,"25000
+.","25000
+."
+Individual,Jamie,Smith,,POBox381,Merigold,MS,38759,Owner/McCartyPottery,2/28/2025,"25000
+.",
+Individual,Mikw,SturdivantIII,,POBox230,Glendora,MS,38928,Farmer/DueWest,2/28/2025,"25000
+.","25000
+."
+Corporation,,,SeemanComposites,POBox3449,Gulfport,MS,39505,N/A,2/28/2025,"50000
+.","50000
+."
+Individual,James,Heidelberg,,1300DriftwoodSt,Pascagoula,MS,39567,"Attorney/HeidelbergSteinberger
+Burrow & Armer, P .A
+.",2/28/2025,"25000
+.","25000
+."
+LLC,,,CloydandAssociatesLLC,433EastBeachDrive,OceanSprings,MS,39564,N/A,2/28/2025,"50000
+.","50000
+."
+Individual,Steven,Bosarge,,705WashingtonAve,Pascagoula,MS,39567,"MarineServicesandCommercialFishing/
+Bosarge Boats, Inc.",2/28/2025,"250000
+, .","250000
+, ."
+LLC,,,ViceBrothersUnlimitedLLC,6524HatfieldStreet,MossPoint,MS,39562,N/A,2/28/2025,"150000
+, .","150000
+, ."
+Individual,Ed,Trehern,,205FrontBeachDr,OceanSprings,MS,39564,Developer/TrehernInvestments,2/28/2025,"50000
+.","50000
+."
+Individual,Mark,Lapaglia,,7738LaiePl,Diamondhead,MS,39525,ProgramManager/USNavyNAVIFOR,2/28/2025,"50000
+.","50000
+."
+Individual,Darrell,Finlay,,517EastBeachDrive,OceanSprings,MS,39564,Gastroenterologist/GulfCoastGastroenterology,2/28/2025,"100000
+, .","100000
+, ."
+Individual,Ed,Hargett,,1007HargettDrive,Charleston,MS,38921,"Corrections/Corrections
+Management Services, Inc.",3/1/2025,"100000
+, .","100000
+, ."
+Individual,Paul,Dees,,2110TribbettRd,Leland,MS,38756,Farmer / Self-employed,3/3/2025,"100000
+, .","100000
+, ."
+Individual,Paul,Hollis,,64CarterDrive,RollingFork,MS,39159,Farmer / Self-employed,3/3/2025,"50000
+.","50000
+."
+Individual,Neal,Suares,,164BayouRoad,Greenville,MS,38701,Physician / Self-employed,3/3/2025,"50000
+.","50000
+."
+InKind,Taylor,Sledge,,772OldAgencyRoad,Ridgeland,MS,39157,FinancialAdvisor/SledgeandCompany,3/3/2025,"47142
+.","47142
+."
+Individual,John,Green,,1900PearidgeRd,Grenada,MS,38902,"RealEstate/
+GreenRealtyManagementCorporation",3/4/2025,"250000
+, .","250000
+, ."
+Individual,Michael,Sanders,,535HillcrestCircle,Cleveland,MS,38732,CEO / Sanders Inc.,3/7/2025,"100000
+, .","100000
+, ."
+Partnership,,,M&FManagementLLP,101JaneCove,Clarksdale,MS,38614,N/A,3/7/2025,"100000
+, .","100000
+, ."
+Individual,Jeremy,Jack,,POBox534,Belzoni,MS,39038,Farmer/SilentShadePlantingCo,3/7/2025,"100000
+, .","100000
+, ."
+Partnership,,,WoodardEubanks&SonsLLP,15MaxwellLane,Ruleville,MS,38771,N/A,3/7/2025,"50000
+.","50000
+."
+Individual,Meriwether,McGettigan,,3375ClaySt,SanFrancisco,CA,94118,Owner/MeriwetherFineJewelry,3/7/2025,"100000
+, .","100000
+, ."
+Individual,Scott,Coopwood,,POBox117,Cleveland,MS,38732,CoopwoodCommunications,3/7/2025,"50000
+.",
+Individual,Charles,"Weissinger, Jr",,Box215,RollingFork,MS,39159,Attorney/Weissinger&Hunter,3/7/2025,"50000
+.","50000
+."
+Individual,Richard,Noble,,104SeymourDr,Indianola,MS,38751,Attorney / Self-employed,3/7/2025,"100000
+, .","100000
+, ."
+Corporation,,,"The Johnson-McAdams Firm, P .A
+.",108WestmarketStreeet,Greenwood,MS,38930,N/A,3/7/2025,"100000
+, .","100000
+, ."
+Corporation,,,AllenBeverages,13300DedeauxRd,Gulfport,MS,39505,N/A,3/7/2025,"100000
+, .","100000
+, ."
+Corporation,,,Blackline,1902 15th Street - Suite 101,Gulfport,MS,39501,N/A,3/7/2025,"100000
+, .","100000
+, ."
+LLC,,,SchwartzOrgler&JordanPLLC,12206Highway49,Gulfport,MS,39503,N/A,3/7/2025,"50000
+.","50000
+."
+LLC,,,"Roberds Bros., LLC",6004MonticillaCir,OceanSprings,MS,39532,N/A,3/7/2025,"50000
+.","50000
+."
+LLC,,,DNAUndergroundLLC,16101SSwanRoad,Gulfport,MS,39503,N/A,3/7/2025,"150000
+, .","150000
+, ."
+Individual,John,Grady,,7470WoodlawnCt,PassChristian,MS,39571,Physician / Self-employed,3/7/2025,"50000
+.","50000
+."
+Individual,Clay,Wagner,,7485FiretowerRd,Kiln,MS,39556,VicePresident/HancockWhitneyBank,3/7/2025,"100000
+, .","100000
+, ."
+Individual,Frederick,"Lundy, Sr",,703EngerSt,Pascagoula,MS,39581,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,Walter,"Gautier, Jr",,2810 Washington Ave.,Pascagoula,MS,39567,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,Darryl,Langley,,POBo1468,OceanSprings,MS,39566,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,Brian,Waters,,703BuenaVistaSt,Pascagoula,MS,39567,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,Jasper,Walsh,,401RuskinAve,OceanSprings,MS,39564,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,Edward,McGorty,,249HillsideAve,BreezyPoint,NY,11697,Member/PascagoulaBarPilotsAssociation,3/7/2025,"25000
+.","25000
+."
+Individual,DR,Gillis,,POBox1447,Columbus,MS,39703,President/TheDutchGroup,3/7/2025,"250000
+, .","250000
+, ."
+Individual,Michael,Retzer,,1540PaslayPl,Lantana,FL,33462,Owner/RetzerResources,3/7/2025,"500000
+, .","500000
+, ."
+Individual,Joseph,Mohamed,,1312RialtoRoad,YazooCity,MS,39040,President/J&JBaggingLLC,3/8/2025,"25000
+.",
+Individual,Jim,Lipscomb,,160BayouRoad,Greenville,MS,38702,Executive/LipscombOilCompany,3/10/2025,"50000
+.","50000
+."
+InKind,Scott,Coopwood,,POBox117,Cleveland,MS,38732,CoopwoodCommunications,3/10/2025,"81417
+.","131417
+, ."
+Individual,Barry,Thompson,,POBox347,Hamilton,MS,39746,BusinessOwner/NexgenCran&Rigging,3/11/2025,"50000
+.","50000
+."
+Individual,Jim,McNeer,,69CountyRoad534,Greenwood,MS,38930,"ChiefOperatingOfficer/
+KennethRThompsonJrBuilderInc",3/11/2025,"50000
+.","50000
+."
+Individual,Cynthia,Newman,,1353rdCircle,Gulfport,MS,39507,Owner/NewmanLumberCompany,3/11/2025,"25000
+.","25000
+."
+Individual,David,Griffith,,"POBox1723
+1200WestSunflowerRd",Cleveland,MS,38732,RealEstate/Appraisal/GriffithRealEstate,3/12/2025,"25000
+.","25000
+."
+Individual,Suresh,Chawla,,902JaneLn,Greenwood,MS,38930,President/DeltaLodgingGroup,3/12/2025,"500000
+, .","500000
+, ."
+Individual,Bern,"Prewitt Jr
+,",,POBox517,Boyle,MS,38730,Farmer/PrewittFarms,3/12/2025,"100000
+, .","100000
+, ."
+Individual,Marcus,"Hooker, Jr",,POBox368,Greenville,MS,38701,Engineer/HookerEngineeringServicesInc,3/12/2025,"100000
+, .","100000
+, ."

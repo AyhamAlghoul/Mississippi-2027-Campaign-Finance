@@ -1,0 +1,173 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,"J Paul
+.",Janoush,,POBox397,Rosedale,MS,38769,"Vice President / Jantran, Inc.",4/4/2025,"200000
+, .","200000
+, ."
+Individual,William,LittonJr,,POBox551,Greenwood,MS,38935,"CEO / Wade, Inc.",4/4/2025,"100000
+, .","100000
+, ."
+LLC,,,"Mills Contracting, LLC","1065GluckstadtRoad
+Building 300 Suite E
+,",Madison,MS,39110,N/A,4/4/2025,"50000
+.","50000
+."
+Individual,John,FairIII,,202TurnberryLane,Starkville,MS,39759,VicePresident/TheFairCompanies,4/4/2025,"50000
+.","50000
+."
+Individual,Johnny,Crane,,POBox428,Fulton,MS,38843,Retired,4/4/2025,"100000
+, .","100000
+, ."
+Individual,Leah,Johnson,,2246OakParkDrive,Tupelo,MS,38801,Retired,4/4/2025,"25000
+.","25000
+."
+Individual,Adam,Paxton,,1020NGlosterSt,Tupelo,MS,38804,Furniture/VogueHome,4/5/2025,"250000
+, .","250000
+, ."
+Individual,Tony,Milam,,"POBox1723
+1200WestSunflowerRd",Tupelo,MS,38802,"Stockholder / Community Mortgage & Loan, Inc.",4/8/2025,"50000
+.","50000
+."
+Individual,Chad,Phillips,,282LakeVillageDrive,Madison,MS,39110,ExecutiveDeveloper/BellamareDevelopment,4/10/2025,"50000
+.","50000
+."
+Individual,Dana,Finch,,825WJeffersonStreet,Tupelo,MS,38804,"Accountant/ J .E Vance & Company, P .A
+. .",4/10/2025,"50000
+.","50000
+."
+Individual,Richard,Perkins,,10600GoodesMillLakeRd,MossPoint,MS,39562,"S .V .P / First Federal
+.",4/11/2025,"25000
+.","25000
+."
+Individual,Frank,Hopper,,POBox816,WestPoint,MS,39773,"Ellis Steel Company, Inc.",4/11/2025,"200000
+, .","200000
+, ."
+Individual,Dan,Moreland,,POBox1250,Starkville,MS,39760,"Moreland Inc.
+,",4/11/2025,"25000
+.","25000
+."
+Individual,Jerry,Toney,,113CannaAvenue,Starkville,MS,39759,President/ CadenceInvestmentServices,4/11/2025,"50000
+.","50000
+."
+Individual,Charles,Rigdon,,POBox2182,Columbus,MS,39704,"Auto Dealer / Columbus Nissan, Inc.",4/11/2025,"50000
+.","50000
+."
+LLC,,,"Columbus Hyundai LLC
+,","150Hwy12E
+POBox2568",Columbus,MS,39702,N/A,4/11/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Columbus Nissan, Inc.","100Hwy12E
+POBox2565",Columbus,MS,39702,N/A,4/11/2025,"100000
+, .","100000
+, ."
+LLC,,,"Free State Strategies, LLC","1688 Laurel St
+.",Jackson,MS,39202,N/A,4/11/2025,"50000
+.","50000
+."
+Corporation,,,Benchmark Construction Corp.,POBox31177,Jackson,MS,39286,N/A,4/11/2025,"100000
+, .","100000
+, ."
+Individual,James,Robertson,,317GusGreenRd,Flora,MS,39071,Unemployed,4/11/2025,"100000
+, .",
+InKind,Cal,"Wells, Jr",,5AnnandaleCottageLn,Madison,MS,39110,Attorney/TwainCapital,4/12/2025,"308320
+, .","308320
+, ."
+Individual,Andrew,MladinichIII,,28119YellowstoneRoad,PassChristian,MS,39571,Retired,4/14/2025,"25000
+.",
+Individual,Shane,Spees,,2619NorthplaceDr,Tupelo,MS,38804,Executive/NMHS,4/14/2025,"22500
+.","22500
+."
+Individual,Maycol,Osorio,,1703OldFanninRoad,Flowood,MS,39232,Unemployed,4/14/2025,"25000
+.","25000
+."
+PAC,,,TenOnePAC,"200 N Congress St Ste 403
+.,",Jackson,MS,39201,N/A,4/14/2025,"350000
+, .","350000
+, ."
+Individual,James,Newman,,150JohnstoneDrive,Madison,MS,39110,CEO/E3Enviromental,4/14/2025,"1000000
+, .","1000000
+, ."
+Individual,DSterling,Kidd,,"2033 Meadowbrook Rd
+.",Jackson,MS,39211,Attorney/BakerDonelson,4/14/2025,"50000
+.","50000
+."
+Individual,Tony,Smith,,206N2ndStreet,Booneville,MS,38829,Self-employed/Booneville Community Pharmacy,4/15/2025,"250000
+, .","250000
+, ."
+Individual,Marlin,Womack,,195WaringRoad,Memphis,TN,38117,Accountant/DHA,4/15/2025,"25000
+.","25000
+."
+LLC,,,FiallosConstructionLLC,1431SpringdaleDr,Jackson,MS,39211,N/A,4/15/2025,"75000
+.","75000
+."
+Individual,John,DavidsonIII,,157HarperSt,Ridgeland,MS,39157,"Managing Partner / Davidson Bowie, PLLC",4/15/2025,"25000
+.","25000
+."
+LLC,,,WaliaPropertiesLLC,133BradshawCrossing,Canton,MS,39046,N/A,4/15/2025,"50000
+.","50000
+."
+LLC,,,"KaydenKumarLLC
+AOneStop#11",806Hwy51N,Brookhaven,MS,39601,N/A,4/15/2025,"25000
+.","25000
+."
+Individual,Crymes,Pittman,,410SPresident,Jackson,MS,39201,"Attorney / Pittman, Roberts & Welsh PLLC
+,",4/15/2025,"100000
+, .","100000
+, ."
+Individual,Carlos,Garcia,,28EastbrookeCircle,Madison,MS,39110,BusinessDevelopmentManager,4/15/2025,"30000
+.","30000
+."
+Individual,Doug,McDaniel,,4772 E Massena Dr.,Jackson,MS,39211,FinancialAdvisor/WaverlyAdvisors,4/16/2025,"50000
+.","50000
+."
+Individual,Bernard,Bean,,628HighlandCircle,Tupelo,MS,38804,COO / University Management Inc.,4/16/2025,"50000
+.","50000
+."
+Individual,Ray,Harrigill,,"1012 Madison Avenue, Ste A",Madison,MS,39110,Self-employed/ Sunray Companies,4/16/2025,"250000
+, .","250000
+, ."
+Individual,Colt,Doom,,1017CR89,NewAlbany,MS,38652,SVP-Banking / BNA Bank,4/17/2025,"50000
+.","50000
+."
+Individual,Walker,Dyess,,2020SpringfieldDrive,Tupelo,MS,38826,Unemployed,4/14/2025,"50000
+.","50000
+."
+Individual,Charles,Johnson,,19SaintAndrewsDrive,Jackson,MS,39211,"Geologist / McGowan Working Partners, Inc.",4/17/2025,"10000
+.",
+Individual,Bill,Mattox,,1435CountyRoad81,NewAlbany,MS,38652,UtilityManager/NALGW,4/17/2025,"25000
+.","25000
+."
+Individual,Glenn,McCullough Jr.,,245CR183,Tupelo,MS,38804,COO/CreateFoundation,4/17/2025,"50000
+.","50000
+."
+Individual,Eason,Leake,,260EastbrookeStreet,Jackson,MS,39216,Commercial Insurance Sales / Ross & Yerger Inc.,4/17/2025,"500000
+, .","500000
+, ."
+PAC,,,CapitalAdvocacyGroupPAC,POBox217,Jackson,MS,39205,N/A,4/17/2025,"500000
+, .","500000
+, ."
+LLC,,,The Clay Figrm,POBox217,Jackson,MS,39205,N/A,4/17/2025,"500000
+, .","500000
+, ."
+LLC,,,"Attorney at Law, PLLC",1406BienvilleBlvd,OceanSprings,MS,39564,N/A,4/17/2025,"400000
+, .","400000
+, ."
+LLC,,,BowmanCoonInvestmentsLLC,POBox13176,Jackson,MS,39236,N/A,4/17/2025,"250000
+, .","250000
+, ."
+Individual,Arthur,Finkelberg,,4134 Oakdridge Dr.,Jackson,MS,39216,"SeniorVP&ManagingDirector/
+FinkelbergInvestmentsofRaymondJames",4/17/2025,"35000
+.","35000
+."
+Corporation,,,"Glenn Machine Works, Inc.",POBox1247,Columbus,MS,39703,N/A,4/17/2025,"150000
+, .","150000
+, ."
+Individual,Bill,Ridgway Jr.,,POBox781,Jackson,MS,39205,"PropertyManagament/
+Ridgway Management Inc.
+,",4/17/2025,"50000
+.","50000
+."
+InKind,Sunny,Sethi,,28EastbrookeCircle,Madison,MS,39110,SeniorVP/BellamareDevelopment,4/17/2025,"374096
+, .","374096
+, ."

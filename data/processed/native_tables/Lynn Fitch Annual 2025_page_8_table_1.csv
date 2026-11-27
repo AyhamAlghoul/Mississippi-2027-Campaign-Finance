@@ -1,0 +1,206 @@
+Col0,Full Name,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,"Aggregate
+YTD"
+Source,First,Last,,Mailing Address,City,State,Zip,Occupation/Employer,Date,Amount,
+LLC,,,"Sowell Place, LLC
+dba Movietown","605 Crescent Blvd Suite 200
+,",Ridgeland,MS,39157,N/A,10/27/2025,"2000000
+, .","2000000
+, ."
+Individual,James,Hankins,,PO Box 517,Ripley,MS,38663,Owner / Hankins Lumber,10/30/2025,"100000
+, .","100000
+, ."
+Individual,Adam,Levitt,,"10 North Dearborn Street,
+6th Floor",Chicago,IL,60602,Partner / DiCello Levitt,10/31/2025,"2000000
+, .","2000000
+, ."
+Individual,Sally,Wiggins,,7213 Belle Fountaine Drive,Ocean Springs,MS,39564,Retired,11/4/2025,"25000
+.","25000
+."
+Individual,Jim,Hardin,,12273 Shriners Blvd Apt B,Biloxi,MS,39532,President / Aladdin Construction,11/4/2025,"100000
+, .","100000
+, ."
+Individual,Christopher,Kelly,,511 Mason Court,Brandon,MS,39047,Logistics Center Manager,11/6/2025,"7500
+.","22500
+."
+Corporation,,,The Friedkin Group,PO Box 441887,Houston,TX,77244,N/A,11/7/2025,"100000
+, .","100000
+, ."
+Individual,"V M
+. .",Thomas,,214 Dewey Ave.,Ocean Springs,MS,39564,Consultant / Guidepost Strategies,11/7/2025,"100000
+, .","100000
+, ."
+Individual,"B B
+. .",Jones,,PO Box 1043,Yazoo City,MS,39194,Retired,11/7/2025,"25000
+.","25000
+."
+Corporation,,,Hengen & Hengen,979 Howard Ave.,Biloxi,MS,39530,N/A,11/7/2025,"25000
+.","25000
+."
+Individual,"H V
+. .",Watkins Jr,,446 Cheyenne Lane,Madison,MS,39110,Business / Self-employed,11/7/2025,"50000
+.","50000
+."
+Individual,Paul,Benton,,"12389 Lamey Bridge Rd
+.",Dieberville,MS,39540,Retired,11/7/2025,"50000
+.","50000
+."
+Individual,Robert,Camp,,"224 Westfield Rd
+.",Ridgeland,MS,39157,Attorney - Judge / Self - Ridgeland Flora,11/7/2025,"100000
+, .","100000
+, ."
+Individual,Larry,Vance,,PO Box 6006,Ridgeland,MS,39157,President / Fox Everett,11/7/2025,"25000
+.","25000
+."
+LLC,,,Trend Consultants LLC,125 Fountains Blvd,Madison,MS,39110,N/A,11/7/2025,"100000
+, .","100000
+, ."
+"Other:
+Political
+Campaign",,,"Friends of Chad McMahan
+McMahan for Mississippi",1637HWY145,Guntown,MS,38849,N/A,11/7/2025,"573500
+, .","573500
+, ."
+Individual,Nick,Mavar,,9102 Victoria Cir,Gulfport,MS,39503,Retired,11/7/2025,"25000
+.","25000
+."
+Individual,Joy,Phillips,,PO Box 819,Gulfport,MS,39502,Retired,11/7/2025,"25000
+.","25000
+."
+LLC,,,The Hurst Group LLC,221 Culleywood Road,Jackson,MS,39211,N/A,11/7/2025,"1000000
+, .","1000000
+, ."
+Individual,Jason,Osborne,,426 Waveland Ave,Waveland,MS,39576,Partner / Connect Strategy,11/8/2025,"100000
+, .","100000
+, ."
+Individual,Mark,Bond,,"1213 Alphabet Rd
+.",Gulfport,MS,39503,Attorney / Balch and Bingham LLP,11/11/2025,"50000
+.","50000
+."
+Individual,Jonathon,Dyal,,9360 Oak Island Rd,Gulfport,MS,39503,Attorney / Balch and Bingham LLP,11/11/2025,"25000
+.","25000
+."
+Individual,Leo,Manuel,,2067 Mauvilla Cove,Biloxi,MS,39531,Attorney / Balch and Bingham LLP,11/11/2025,"50000
+.","50000
+."
+Individual,Terry,Green,,PO Box 2788,Sugae Land,TX,77487,Owner / Island View Casino,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Laura,Graham,,PO Box 1600,Gulfport,MS,39502,Business / Self-employed,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Michael,Pettis,,46 54th Street,Gulfport,MS,39507,Attorney / Balch and Bingham LLP,11/11/2025,"50000
+.","50000
+."
+Individual,Sonia,Shurden,,1533 2nd St.,Gulfport,MS,39501,Attorney / Samson & Powers,11/11/2025,"50000
+.","50000
+."
+Individual,Brandon,Payne,,13314 Kinder Dr.,Gulfport,MS,39503,Founder / The Payne Group,11/11/2025,"500000
+, .","500000
+, ."
+Individual,Hugh,Keating,,26 Greenbriar Dr,Gulfport,MS,39507,Mayor / City of Gulfport,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Hunter,Lipscomb,,605 Arbour Ct,Ridgeland,MS,39157,Director of Corporate Strategy / Andercorp,11/11/2025,"25000
+.","25000
+."
+Individual,Ashely,Lenzi,,6016 Vista Cir,Gulfport,MS,39507,Homemaker,11/11/2025,"100000
+, .","100000
+, ."
+Individual,John,Dane III,,11583 Bluff Ln,Gulfport,MS,39503,Chairman / US Marine,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Ronald,Peresich,,2015 Bayside Dr,Biloxi,MS,39532,Attorney / Self-employed,11/11/2025,"25000
+.","25000
+."
+Individual,Roy,Anderson III,,PO Box 520,Gulfport,MS,39502,Owner / Andercorp,11/11/2025,"250000
+, .","250000
+, ."
+Individual,Ben,Stone,,PO Box 130,Gulfport,MS,39502,Attorney / Balch and Bingham LLP,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Ricky,Cox,,1344 E Beach Blvd,Gulfport,MS,39501,Attorney / Balch and Bingham LLP,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Roderick,Alexander Jr,,10744 Bayou Plantation Ln,Gulfport,MS,39503,Attorney / Balch and Bingham LLP,11/11/2025,"100000
+, .","100000
+, ."
+LLC,,,The McKnight Law Firm PLLC,PO Box 10465,Gulfport,MS,39505,N/A,11/11/2025,"25000
+.","25000
+."
+LLC,,,"Scialdone Law Firm, PLLC",PO Box 4080,Gulfport,MS,39502,N/A,11/11/2025,"500000
+, .","500000
+, ."
+Corporation,,,Seeman Composites,PO Box 3449,Gulfport,MS,39505,N/A,11/11/2025,"100000
+, .","100000
+, ."
+LLC,,,"CSWR LLC
+,","1630 Des Peres Rd Ste 140
+.",St. Louis,MO,63131,N/A,11/11/2025,"100000
+, .","100000
+, ."
+Individual,Paul,Bertucci,,Post Office Box 10140,Gulfport,MS,39505,VP / FEB Distributing,11/11/2025,"400000
+, .","400000
+, ."
+PAC,,,"Mississippi Power Company
+State PAC",PO Box 4079,Gulfport,MS,39502,N/A,11/11/2025,"200000
+, .","200000
+, ."
+Corporation,,,Chevron Corporate Affairs,PO Box 6042,San Ramen,CA,94583,N/A,11/11/2025,"50000
+.","50000
+."
+Individual,Camp,Pittman,,605 Taylor St,Corinth,MS,38834,Attorney / Self-employed,11/12/2025,"100000
+, .","100000
+, ."
+Individual,Monica,Harrigill,,1012 Madison Ave,Madison,MS,39110,Managing Member / Sunray,11/14/2025,"250000
+, .","250000
+, ."
+Individual,Kent,Nicaud,,849 E Scenic Dr,Pass Christian,MS,39571,President & CEO / Memorial Health System Hospital,11/17/2025,"500000
+, .",
+Individual,Dikran,Yacoubian,,1 Monckton Blvd,Columbia,SC,29206,Owner / LoudDoor,11/19/2025,"100000
+, .","100000
+, ."
+Individual,Johnny,Crane,,116 Francis Drive,Fulton,MS,38843,CEO / FL Crane & Sons,11/25/2025,"20000
+.","120000
+, ."
+Individual,Lowell,Hinton,,419 County Rd 702,Corinth,MS,38834,Supervisor / Alcorn County,11/25/2025,"25000
+.","25000
+."
+LLC,,,Moss Law Firm PLLC,502 E Waldron Street,Corinth,MS,38834,N/A,11/25/2025,"25000
+.","25000
+."
+Individual,Michael,Dees,,PO Box 98,Ripley,MS,38663,Retired,11/25/2025,"200000
+, .","200000
+, ."
+Individual,Harold,Hankins,,106 Forest Gate Road,Ripley,MS,38663,Owner / Hankins Lumber,11/25/2025,"100000
+, .","100000
+, ."
+Individual,Ronald,Moore,,3733 County Road 100,Corinth,MS,38834,Reverend,11/25/2025,"25000
+.","25000
+."
+Individual,Timothy,Smith,,4704 N Harper Rd,Corinth,MS,38834,Founder / Avectus,11/25/2025,"250000
+, .","250000
+, ."
+Individual,Richard,Dobbins Sr,,3233 N Polk St,Corinth,MS,38834,Accountant / Self-employed,11/25/2025,"150000
+, .","150000
+, ."
+Individual,Frank,Howell,,PO Box 743,Corinth,MS,38835,President / King Manufacturing,11/25/2025,"25000
+.","25000
+."
+Individual,Michael,Massengill,,151 County Road 511,Ripley,MS,38863,President/ Big M,11/25/2025,"50000
+.","50000
+."
+Corporation,,,Tull Brothers Inc.,PO Box 867,Corinth,MS,38835,N/A,11/25/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Dobbins & Mitchell P .A
+, .","PO Box 730
+725 Shiloh Rd
+.",Corinth,MS,38835,N/A,11/25/2025,"100000
+, .","100000
+, ."
+Individual,J Clayton,Stanley,,4172 N Harper Road,Corinth,MS,38834,President / NESCO,11/25/2025,"50000
+.","50000
+."
+LLC,,,L Properties LLC,PO Box 1150,Corinth,MS,38835,N/A,11/25/2025,"25000
+.","25000
+."

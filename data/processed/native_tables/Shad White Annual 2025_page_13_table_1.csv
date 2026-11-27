@@ -1,0 +1,169 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+"Other:
+Reimbursement",Shadrack,White,,504ShalomWay,Flowood,MS,39232,StateAuditor/StateofMississippi,8/28/2025,"11700
+.","76200
+."
+LLC,,,GuidepointLLC,1037LakeVillageCir,Brandon,MS,39047,N/A,8/28/2025,"100000
+, .",
+LLC,,,GuidepointLLC,1037LakeVillageCir,Brandon,MS,39047,N/A,8/28/2025,"250000
+, .","350000
+, ."
+LLC,,,"CHSSharedBusinessOperationsLLC
+CommunityHelathSystems",POBox5006,Anticoch,TN,37013,N/A,8/28/2025,"500000
+, .","500000
+, ."
+Individual,Don,Perry,,424 Pecan Ave.,Philadelphia,MS,39350,Owner/PerryConstructionCompany,8/28/2025,"50000
+.","50000
+."
+Corporation,,,CSXTransportationInc,500 Water Street (C-115),Jacksonville,FL,32202,N/A,9/5/2025,"100000
+, .","100000
+, ."
+Individual,Richard,Przybelski,,59BeverlyHillsLoop,Petal,MS,39465,Retired,9/5/2025,"50000
+.","75000
+."
+Corporation,,,AT&T,1010PineStreet,StLouis,MO,63101,N/A,9/12/2025,"100000
+, .","100000
+, ."
+Individual,Jay,Davidson,,POBox5738,Meridian,MS,39302,Distributor /SPS,9/12/2025,"250000
+, .","250000
+, ."
+Corporation,,,"Newsom, Inc.",1341Hwy1North,Greenville,MS,38703,N/A,9/12/2025,"50000
+.","50000
+."
+Corporation,,,"Swiftwater Sales & Rentals, Inc.",1341Hwy1North,Greenville,MS,39703,N/A,9/12/2025,"50000
+.","50000
+."
+Individual,Larry,Clark,,POBox789,Amory,MS,38821,Self-employed,9/19/2025,"100000
+, .","100000
+, ."
+Individual,Ernie,Joiner,,POBox939,Waynesboro,MS,39367,InsuranceAgent/JoinerInsurance,9/19/2025,"50000
+.","50000
+."
+Corporation,,,"McLainPlumbing&
+Electrical Service, Inc.","107MagnoliaSt
+POBox604",Philadelphia,MS,39350,N/A,9/19/2025,"100000
+, .","100000
+, ."
+LLC,,,"American Portable Buildings, LLC",999VirginiaDrive,Meridian,MS,39301,N/A,9/19/2025,"50000
+.","50000
+."
+LLC,,,"Evans & Monsour, PLLC
+LawFirm","162124thAvenue
+POBox4273",Meridian,MS,39304,N/A,9/19/2025,"25000
+.","25000
+."
+Corporation,,,"Norman Enterprises, Inc.",POBox1350,Meridian,MS,39302,N/A,9/19/2025,"50000
+.","50000
+."
+Individual,Randy,Carroll,,6211PinedaleRd,Meridian,MS,39305,CEO/EastMSElectricPowerCoOp,9/19/2025,"25000
+.","25000
+."
+Individual,"ML
+..",Waters,,5410OverbrookLn,Meridian,MS,39305,Executive/WatersInternationalTrucks,9/19/2025,"50000
+.","50000
+."
+Individual,Jennifer,Rodriguez,,509TimberRidgeRoad,Meridian,MS,39305,Insurance/Mery&Rosenbaum,9/19/2025,"50000
+.","50000
+."
+Individual,"E Bruce
+.",Martin,,POBox1729,Meridian,MS,39302,CEO/MeyerandRosenbaum,9/19/2025,"100000
+, .","100000
+, ."
+Individual,Amy,Gentry,,"803 Pinckney Church Rd
+.",Union,MS,39365,LibertyAlliance,9/19/2025,"25000
+.","25000
+."
+Individual,Rick,Barry,,5141WindsorRoad,Meridian,MS,39305,Insurance/Mery&Rosenbaum,9/19/2025,"50000
+.","50000
+."
+Individual,Benjamin,Shirley,,961CarlHarpeerRd,Meridian,MS,39301,Owner/BonitaAutoSales,9/19/2025,"50000
+.","50000
+."
+Corporation,,,"Thermo-Kool
+Mid-South Industries, Inc.",POBox989,Laurel,MS,39441,N/A,9/26/2025,"50000
+.","50000
+."
+Individual,David,Herring,,100GardenRd,Laurel,MS,39443,"Owner / David L Herring Contractor, LLC",9/26/2025,"250000
+, .","250000
+, ."
+Individual,Douglas,Tillery,,POBox4367,Laurel,MS,39441,Dentist / Self-employed,9/26/2025,"50000
+.",
+Individual,Terry,Caves,,29WindemereBlvd,Laurel,MS,39443,Attorney / Self-employed,9/26/2025,"100000
+, .","100000
+, ."
+Individual,Nancy,Billingsley,,20TallahomaWestDrive,Laurel,MS,39440,Retired,9/26/2025,"100000
+, .","100000
+, ."
+Individual,Nathan,Stringer,,POBox126,Stinger,MS,39481,Owner/B&RIndustrialSupply,9/26/2025,"100000
+, .","100000
+, ."
+Individual,Douglas,Rogers,,POBox1805,Collins,MS,39428,Rancher/RogersBarHR,9/26/2025,"50000
+.","50000
+."
+Individual,Brian,Saucier,,325TSmithRd,Hattiesburg,MS,39401,Owner /Keith'sSuperstores,9/26/2025,"100000
+, .","100000
+, ."
+Individual,Andrew,MladinichIII,,28119YellowstoneRoad,PassChristian,MS,39571,Retired,9/14/2025,"10000
+.",
+Individual,Hampton,Thames,,100740thCourt,Meridian,MS,39305,Banker/CNB,9/17/2025,"25000
+.","25000
+."
+Individual,Benjamin,VanCleave,,262TidewaterRd,Hattiesburg,MS,39402,Vice President / Buffalo Services Inc.,9/19/2025,"25000
+.","25000
+."
+Individual,Minh,Duong,,90142ndCT,Meridian,MS,39305,Optometrist/MSEyeCare,9/21/2025,"25000
+.","25000
+."
+Individual,Mit,Cole,,POBox6,Ellisville,MS,39437,Banker/Renasant,9/23/2025,"50000
+.","50000
+."
+Individual,William,Horne,,"P .O Box 573
+.",Laurel,MS,39441,Unemployed,9/23/2025,"50000
+.","50000
+."
+Individual,Michael,Burroughs,,105CollinsRoad,Laurel,MS,39443,President / Burroughs Diesel Inc.,9/26/2025,"100000
+, .","100000
+, ."
+Individual,Jeff,Bowman,,102WildMeadows,Hattiesburg,MS,39402,CEO/CooperativeEnergy,10/3/2025,"100000
+, .","100000
+, ."
+LLC,,,"ScottJohnsonSpecialty
+ServicesLLC",971IndustrialParkRdNE,Brookhaven,MS,39601,N/A,10/3/2025,"650000
+, .","650000
+, ."
+Individual,John,Ferrucci,,"27280 Bradley Rd
+.",PassChristian,MS,39571,GeneralManager/SilverSlipper,10/3/2025,"50000
+.","50000
+."
+Individual,Michael,Chancellor,,POBox505,Laurel,MS,39441,Owner / Chancellor Inc.,10/3/2025,"100000
+, .","100000
+, ."
+Individual,Kim,Knobles,,1304HomewoodDrive,Laurel,MS,39440,Retired,10/3/2025,"100000
+, .","100000
+, ."
+Individual,Jay,Fenton,,207South13thAvenue,Laurel,MS,39440,CEO/VentureOil,10/3/2025,"250000
+, .","250000
+, ."
+Corporation,,,Read Drug's Inc.,POBox8111,Laurel,MS,39441,N/A,10/3/2025,"100000
+, .","100000
+, ."
+Individual,Carl,Stevens,,12SherwoodLn,Ellisville,MS,39437,Physician / Self-employed,10/3/2025,"50000
+.","50000
+."
+LLC,,,"MSLCP LLC
+,",206EGovernmentSt,Brandon,MS,39042,N/A,10/8/2025,"150000
+, .","150000
+, ."
+Corporation,,,HOL-MAC Corporation,POBox349,BaySprings,MS,39422,N/A,10/8/2025,"100000
+, .","100000
+, ."
+Individual,Douglas,Tillery,,POBox4367,Laurel,MS,39441,Dentist / Self-employed,10/8/2025,"100000
+, .","150000
+, ."
+Individual,Casey,Sauls,,2StonesthrowDr,Laurel,MS,39440,Owner/SaulsConstruction,10/8/2025,"100000
+, .","100000
+, ."
+Individual,Thomas,Thames,,POBox145,Laurel,MS,39441,Self-employed,10/8/2025,"25000
+.","25000
+."

@@ -1,0 +1,172 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,Bradford,Kent,,POBox686,Laurel,MS,39441,SouthGroupInsurance,10/8/2025,"50000
+.","50000
+."
+LLC,,,M&MEnterprisesofLaurelLLC,531CentralAveSuiteC,Laurel,MS,39440,N/A,10/8/2025,"50000
+.","50000
+."
+Individual,Thomas,Steinwinder,,12086thAve,Laurel,MS,39440,ManagingEngineer/BrownAndCaldwell,10/8/2025,"50000
+.","50000
+."
+Individual,Sue,Bridges,,148SellersCooleyDr,Laurel,MS,39443,Self-employed,10/8/2025,"250000
+, .","250000
+, ."
+Individual,Karen,Rasberry,,425ReidRoad,Laurel,MS,39443,Unemployed,10/9/2025,"110000
+, .","110000
+, ."
+Individual,Bob,Stone,,52MyrtleWoodLane,Laurel,MS,39441,"Owner, Manager / OSSCI",10/9/2025,"20000
+.","20000
+."
+Individual,Risher,Caves,,36WindermereBoulevard,Laurel,MS,39443,Attorney/Caves&CavesLawFirm,10/10/2025,"100000
+, .","100000
+, ."
+Individual,Marcus,Martin,,POBox303,Laurel,MS,39441,"CPA / Carr, Riggs & Ingram",10/14/2025,"50000
+.","50000
+."
+Individual,Don,McDonald,,286MorningStarRd,Soso,MS,39480,"CPA / Carr, Riggs & Ingram",10/14/2025,"50000
+.","50000
+."
+Individual,Douglas,Jefcoat,,56DykesRoad,Soso,MS,39480,Veterinarian/SawmillAnimalHospital,10/14/2025,"50000
+.","50000
+."
+Individual,John,Kane,,119McDonaldLn,BaySaintLouis,MS,39520,Realtor/JohnMcDonaldRealty,10/14/2025,"25000
+.","25000
+."
+Individual,David,Hemeter,,6008AnglerDr,Picayune,MS,39466,LoanOfficer/FirstNationalBankPicayune,10/14/2025,"50000
+.","50000
+."
+LLC,,,"Case Lane Co., LLC",648Highway61N,Natchez,MS,39120,N/A,10/14/2025,"50000
+.","50000
+."
+Individual,Christopher,Crowe,,POBox5007,Meridian,MS,39302,"President / Magnolia Steel Co., Inc.",10/14/2025,"400000
+, .","400000
+, ."
+LLC,,,Brown&LangstonPLLC,124EMainSt,Starkville,MS,39759,Attorney,10/14/2025,"50000
+.","50000
+."
+Corporation,,,PalletSourceInc,228MtPleasantRoad,MtPleasant,MS,38649,N/A,10/14/2025,"100000
+, .","100000
+, ."
+Individual,John,WilliamsIII,,4218ERidgeDr,Jackson,MS,39211,FinancialWilliams/WilliamsWealthAdvisors,10/14/2025,"250000
+, .","250000
+, ."
+Individual,Neil,Scrimpshire,,115LakeEstatesDr,Hattiesburg,MS,39402,PawnInvestments,10/14/2025,"400000
+, .","400000
+, ."
+Individual,Van,Ray,,7306Highway342,Pontotoc,MS,38863,Retired,10/14/2025,"25000
+.","25000
+."
+Individual,Dave,Pace,,POBox727,Brookhaven,MS,39602,"President / Brookhaven Monument Co, Inc",10/14/2025,"25000
+.","25000
+."
+Individual,Ken,Austin,,1100WBeachBlvd#512,PassChristian,MS,39571,Broker/Owner/MississippiCoastRealty,10/15/2025,"50000
+.","50000
+."
+LLC,,,"Stephen D Myrick C .P .A L .L .C
+, ., .","POBox540
+103NArchusaAvenue",Quitman,MS,39355,N/A,10/17/2025,"50000
+.","50000
+."
+Individual,Keith,Blakeney,,POBox545,BaySprings,MS,39422,CEO / SIC Inc.,10/17/2025,"150000
+, .","150000
+, ."
+Individual,Michael,Cure,,106YarbroughPlace,Waveland,MS,39576,President/CureLandCompanyLLC,10/17/2025,"50000
+.","50000
+."
+Individual,Barry,Bouchillon,,40StatelineRoadWest,Southaven,MS,38671,Insurance/StateFarmInsurance,10/17/2025,"25000
+.","50000
+."
+LLC,,,DaSeafoodPotLLC,5268PleasureSt,BaySaintLouis,MS,39520,N/A,10/22/2025,"50000
+.","50000
+."
+Corporation,,,"Superior Optical Labs, Inc",6525SunplexDrive,OceanSprings,MS,39564,N/A,10/22/2025,"50000
+.","50000
+."
+Individual,Heather,Ladner,,606AthleticDrive,BaySaintLouis,MS,39520,Attorney/ButlerSnow,10/22/2025,"50000
+.","50000
+."
+Individual,Aline,Ward,,812SBeachBlvd,BaySaintLouis,MS,39520,Realtor,10/22/2025,"50000
+.","50000
+."
+Individual,Sanders,Kane,,8009WillowSt,NewOrleans,LA,70118,,10/22/2025,"20000
+.","20000
+."
+Individual,Keith,Starita,,20281LongviewRd,LongBeach,MS,39560,VP/CornettBolt&ScrewInc,10/22/2025,"70000
+.","70000
+."
+Individual,Patrick,Johnson,,"P .O Box 457
+.",Tunica,MS,38676,Farmer / Cypress Brake Planting Co.,10/23/2025,"25000
+.","25000
+."
+"Other:
+Interest
+Income",,,RenasantBank,POBox4140,Tupelo,MS,38803,N/A,10/23/2025,"157453
+, .","2183579
+, ."
+LLC,,,"RLS Tree Farm, LLC",7ECommerceSt,Hernando,MS,38632,N/A,10/24/2025,"100000
+, .","100000
+, ."
+Individual,Brad,Yarbrough,,3WestPinsCourt,Natchez,MS,39120,CarDealer/NatchezFord,10/31/2025,"50000
+.",
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,11/1/2025,"199518
+, .",
+Individual,Joseph,Mohamed,,1024NeelyRd,Bentonia,MS,39040,"President / J&J Bagging, LLC",11/3/2025,"25000
+.","50000
+."
+Individual,Brad,Yarbrough,,3WestPinsCourt,Natchez,MS,39120,CarDealer/NatchezFord,11/3/2025,"50000
+.","100000
+, ."
+Individual,Michael,Pettis,,4654thStreet,Gulfport,MS,39507,Attorney/Balch&Bingham,11/4/2025,"50000
+.","150000
+, ."
+Individual,Mark,Horne,,2430RidgewoodDrive,Laurel,MS,39440,Physician/SCRMC,11/4/2025,"50000
+.","50000
+."
+Individual,Denton,Biglane,,20Stacylane,Natchez,MS,39120,Owner/UnitedMSBank,11/4/2025,"50000
+.","50000
+."
+Individual,Oby,Rogers,,POBo700,Collins,MS,39428,Attorney / Self-employed,11/4/2025,"50000
+.","50000
+."
+Individual,Dan,Cordell,,206CommissaryDr,OliveBranch,MS,38654,Engineer / Civil-Link,11/4/2025,"250000
+, .","250000
+, ."
+Individual,David,Coker,,139FenwickCir,Madison,MS,39110,InvestmentAdvisor/Coker&Palmer,11/4/2025,"35000
+.","35000
+."
+Individual,Michael,Faust,,185CedarRidgeRoad,McComnb,MS,39468,CPA/FaustandAssociates,11/4/2025,"100000
+, .","100000
+, ."
+LLC,,,"Cunnigham CPA's, PLLC",PostOfficeBox675,Belzoni,MS,39038,N/A,11/4/2025,"25000
+.","25000
+."
+Individual,Jason,Chiniche,,725OldSpanishTrail,BaySaintLouis,MS,39520,Engineer/ChinicheEngineering,11/4/2025,"50000
+.","50000
+."
+Individual,Jody,Herring,,1006UnionChurchRoad,Meadville,MS,39653,HerringGas,11/4/2025,"50000
+.","50000
+."
+Individual,David,RiceIII,,145WisteriaTrail,Laurel,MS,39443,Unemployed,11/4/2025,"25000
+.","25000
+."
+Individual,Charles,"Caldwell Jr
+,",,109DanaRoad,Natchez,MS,39120,RetiredCPA(Partner)/SilasSimmonsLLP,11/4/2025,"30000
+.","30000
+."
+Individual,Danny,Mason,,314MasonTriggRoad,Seminary,MS,39479,"Sales/Manager/Co-Owner /
+Mason Forest Production, Inc.",11/4/2025,"250000
+, .","250000
+, ."
+Individual,Christopher,Kelly,,511 MasonCourt,Brandon,MS,39047,Unemployed,11/6/2025,"7500
+.","22500
+."
+Individual,Kirk,Dickerson,,"P .O Box 1249
+.",Kosciusko,MS,39090,Owner/DickersonPetroleumInc,11/7/2025,"100000
+, .","100000
+, ."
+Individual,Robert,Mays,,POBox248,Ripley,MS,38663,RipleyDrugCompany,11/7/2025,"25000
+.","75000
+."

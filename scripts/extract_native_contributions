@@ -1,0 +1,79 @@
+from pathlib import Path
+import fitz
+import pandas as pd
+
+project_root = Path(__file__).resolve().parent.parent
+raw_folder = project_root / "data" / "raw"
+output_folder = project_root / "data" / "processed" / "native_tables"
+
+output_folder.mkdir(parents=True, exist_ok=True)
+
+
+def classify_page(page):
+    text = page.get_text("text")
+    if not text.strip():
+        return "requires_ocr"
+    lines = text.splitlines()[:8]
+    headings = " ".join(lines).lower()
+    if (
+        "itemized disbursements" in headings
+        or "itemized expenditures" in headings):
+        return "disbursements"
+    if (
+        "itemized contributions" in headings
+        or "itemized receipts" in headings):
+        return "contributions"
+    return "unclassified"
+
+
+inventory = []
+for pdf_path in sorted(raw_folder.rglob("*.pdf")):
+    with fitz.open(pdf_path) as document:
+        print(f"\nFile: {pdf_path.name}")
+        for page_number in range(1, len(document) + 1):
+            page = document[page_number - 1]
+            page_type = classify_page(page)
+            print(f"Page {page_number}: {page_type}")
+            if page_type != "contributions":
+                inventory.append({
+                    "source_file": pdf_path.name,
+                    "source_page": page_number,
+                    "page_type": page_type,
+                    "status": "skipped",
+                    "rows": 0,
+                    "columns": 0  })
+                continue
+
+            tables = page.find_tables()
+            if not tables.tables:
+                inventory.append({
+                    "source_file": pdf_path.name,
+                    "source_page": page_number,
+                    "page_type": page_type,
+                    "status": "no_table_detected",
+                    "rows": 0,"columns": 0 })
+                
+            for i, table in enumerate(tables.tables):
+                df = table.to_pandas()
+                output_path = output_folder / (
+                    f"{pdf_path.stem}_page_{page_number}"
+                    f"_table_{i + 1}.csv")
+                df.to_csv(output_path, index=False)
+                inventory.append({
+                    "source_file": pdf_path.name,
+                    "source_page": page_number,
+                    "page_type": page_type,
+                    "status": "table_detected",
+                    "rows": len(df),
+                    "columns": len(df.columns)})
+
+inventory_df = pd.DataFrame(inventory)
+
+inventory_df.to_csv(
+    output_folder.parent / "native_table_inventory.csv", index=False)
+
+print("\nExtraction complete.")
+print(inventory_df.to_string(index=False))
+
+print("\nPage classification summary:")
+print(inventory_df["page_type"].value_counts())

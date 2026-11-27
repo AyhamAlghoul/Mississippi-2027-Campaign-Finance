@@ -1,0 +1,182 @@
+Col0,Full Name,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,"Aggregate
+YTD"
+Source,First,Last,,Mailing Address,City,State,Zip,Occupation/Employer,Date,Amount,
+Individual,Emerson Barney,Robinson III,,600 Northlake Avenue,Ridgeland,MS,39157,,10/7/2025,"25000
+.",
+Individual,Emerson Barney,Robinson III,,600 Northlake Avenue,Ridgeland,MS,39157,,10/7/2025,"75000
+.","100000
+, ."
+Individual,Daniel,Grafton,,101 St. Livie Ct,Madison,MS,39110,Retired,10/10/2025,"100000
+, .","100000
+, ."
+Individual,Thomas,Nusz,,178 Augusta Lane,Madison,MS,39110,Energy / Self-employed,10/10/2025,"25000
+.","25000
+."
+Individual,Wesley,Goings III,,101 Kirkwood Ct,Jackson,MS,39211,"Management / Telepax, Inc.",10/10/2025,"100000
+, .","100000
+, ."
+Individual,James,Herring,,232 E Semmes St,Canton,MS,39046,"Attorney / Herring, Long & Crews",10/10/2025,"500000
+, .",
+Individual,Robbie,Hughes,,200 Dominican Dr Apt 1213,Madison,MS,39110,Retired,10/17/2025,"50000
+.","50000
+."
+Individual,Thomas,Milam,,PO Box 1247,Madison,MS,39130,Lawyer / Self-employed,10/17/2025,"25000
+.","35000
+."
+Individual,Elizabeth,Eason,,123 Noah's Mill Rd,Madison,MS,39110,Retired,10/17/2025,"25000
+.","25000
+."
+Individual,Michael,Wallace,,318 Hillview Dr,Ridgeland,MS,39157,Attorney / Wise Carter,10/17/2025,"50000
+.","50000
+."
+Individual,Irl Dean,Rhodes,,107 Airline Terrac,Pearl,MS,39208,Retired,10/17/2025,"50000
+.","100000
+, ."
+Corporation,,,Benchmark Construction Corp.,PO Box 31177,Jackson,MS,39286,N/A,10/17/2025,"100000
+, .","200000
+, ."
+Corporation,,,Pileum Corporation,190 East Capitol Street; Suite 175,Jackson,MS,39201,N/A,10/17/2025,"100000
+, .","100000
+, ."
+LLC,,,"RSLLC
+,",8151 Highway 177,Red Rock,OK,74651,N/A,10/17/2025,"250000
+, .","500000
+, ."
+LLC,,,Xcaliber International LTD LLC,"One Tobacco Raod
+4747 NE 1st Street",Pryor,OK,74361,N/A,10/17/2025,"1000000
+, .","1000000
+, ."
+Individual,SL,Sethi,,100 Trey Cove,Madison,MS,39110,Owner / Jackie's,10/21/2025,"100100
+, .","100100
+, ."
+Individual,Marshall,Bennett,,1803 Howard St,Jackson,MS,39202,Attorney / Wolf Popper LLP,10/21/2025,"25000
+.",
+Individual,Rebecca,Briggs,,"124 Madison Plaza, Suite 1200",Madison,MS,39110,Managing Broker / Briggs Properties,10/21/2025,"50000
+.","50000
+."
+Individual,Joe Sam,Owen,,PO Box 673,Gulfport,MS,39502,Attorney / Self-employed,10/21/2025,"100000
+, .","100000
+, ."
+Individual,Bob,Atkins,,PO Box 755,Madison,MS,39110,Insurance Agency Manager / MS Farm Bureau Insurance,10/21/2025,"25000
+.","25000
+."
+Individual,Pete,Cajoleas,,141 Woodland Hills Blvd,Madison,MS,39110,Retired,10/21/2025,"25000
+.","25000
+."
+Individual,David,Ayers,,106 Oakhurst Trl,Ridgeland,MS,39157,Attorney / Watkins & Eager,10/21/2025,"25000
+.",
+Individual,Steven,Roberts,,414 Greenwood lane,Ridgeland,MS,39157,VP / Alliant Insurance,10/21/2025,"25000
+.","25000
+."
+Individual,Carey,Johnston,,1064 Stokes Rd,Canton,MS,39046,Endodontist / Retired,10/21/2025,"50000
+.","50000
+."
+Individual,Timothy,Mask,,134 Apple Blossom Drive,Brandon,MS,39047,President / Maris West Baker,10/21/2025,"100000
+, .","350000
+, ."
+Individual,Scott,Eaves,,1720 Pecan Grove,Tupelo,MS,38801,President / Plan House,10/27/2025,"100000
+, .","100000
+, ."
+Individual,Kenneth,Nowlin,,4758HWY15N,Ecru,MS,38841,Owner / Real Estate,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,"James A Hodges Const., Inc.",1281CR811,Saltillo,MS,38866,N/A,10/27/2025,"50000
+.","50000
+."
+Corporation,,,Engineering Solutions Inc.,1324 N Veterans Blvd,Tupelo,MS,38804,N/A,10/27/2025,"75000
+.","75000
+."
+Corporation,,,BNSF Railway Company,"2500 Lou Menk Drive, AOB-2",Fort Worth,TX,76131,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,Norfolk Southern Corp,650 W Peachtree Street NW,Atlanta,GA,30308,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,CSX Transportation Inc,500 Water St,Jacksonville,FL,32202,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Cornerston Govermnent
+Affairs, Inc.","800 Maine Avenue, SW 7th Floor
+,",Washington,DC,20024,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Management & Training Corp
+Political Action Committee",PO Box 10,Centerville,UT,84014,N/A,10/27/2025,"500000
+, .","500000
+, ."
+LLC,,,"Hayes Dent Public
+Strategies LLC",975 North Street Ste 206,Jackson,MS,39203,N/A,10/27/2025,"25000
+.","25000
+."
+Individual,Kyle,Williams,,4501 Katherine Blvd,Jackson,MS,39211,Attorney / Brunini Attorneys At Law,10/27/2025,"25000
+.","125000
+, ."
+PAC,,,Friends of Mississippi Hospitals,116 Woodgreen Crossing,Madison,MS,39110,N/A,10/27/2025,"250000
+, .",
+Individual,Joseph,Sims,,4125 Crane Blvd,Jackson,MS,39216,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,Sidney,Allen Jr,,200 Brae Burn Drive,Jackson,MS,39211,Senior Government Relations Advisor / Butler Snow,10/27/2025,"100000
+, .","150000
+, ."
+Individual,K Neal,Ricks Jr,,"1888 Main St. Ste C
+PMB#112",Madison,MS,39110,Senior Government Relations Advisor / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,Kathryn,Stewart,,119 Shoreline Dr,Madison,MS,39110,Senior Government Relations Advisor / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,Parker,Berry,,102 Webb Ln,Flowood,MS,39232,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,P Ryan,Beckett,,4166 Dogwood Drive,Jackson,MS,39211,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,R Wilson,Montjoy II,,202 Agency Burn,Ridgeland,MS,39157,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,Tommie,Cardin,,176 Green Glades,Ridgeland,MS,39157,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Individual,R Barry,Cannada,,827 Pinehurst Place,Jackson,MS,39202,Attorney / Butler Snow,10/27/2025,"100000
+, .","100000
+, ."
+Corporation,,,RAI Services Company,401 N Main Street,Winston-Salem,NC,27101,N/A,10/27/2025,"100000
+, .","100000
+, ."
+PAC,,,Build MS PAC,4209 Lakeland Drive #214,Flowood,MS,39232,N/A,10/27/2025,"50000
+.","50000
+."
+PAC,,,"Mississippi Dental Political
+Action Committee",439 B Katherine Drive,Flowood,MS,39232,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Individual,David,Webb,,202 Runaway Point,Ridgeland,MS,39157,Shareholder / Baker Donelson,10/27/2025,"100000
+, .","125000
+, ."
+Individual,Charlie,Ross,,PO Box 651,Jackson,MS,39205,Attorney / Wise Carter Child & Caraway,10/27/2025,"50000
+.","50000
+."
+Individual,Charles,Cowan,,147 Reunion Drive,Madison,MS,39110,Attorney / Wise Carter Child & Caraway,10/27/2025,"25000
+.","25000
+."
+Individual,Kent,Nicaud,,849 E Scenic Dr,Pass Christian,MS,39571,President & CEO / Memorial Health System Hospital,10/27/2025,"500000
+, .",
+Individual,Gerald,Abdalla,,105 Olypia Fields Dr,Jackson,MS,39211,"Attorney / Abdalla Law, PLLC",10/27/2025,"25000
+.","25000
+."
+Individual,Nick,Fulton,,106 Willowood Cove,Madison,MS,39110,Owner / USA Pawn of MS,10/27/2025,"25000
+.","25000
+."
+Corporation,,,"MMC Materials, Inc.",PO Box 2569,Madison,MS,39130,N/A,10/27/2025,"100000
+, .","100000
+, ."
+Individual,W Lawrence,Deas,,2659 Lake Cir,Jackson,MS,39211,Attorney / Liston & Deas PLLC,10/27/2025,"1800000
+, .","1800000
+, ."
+Individual,William,Liston,,3838 Redbud Rd,Jackson,MS,39211,Attorney / Liston & Deas PLLC,10/27/2025,"1800000
+, .","1800000
+, ."
+Individual,Matthew,McDonald,,117 Little Creek Rd,Ridgeland,MS,39157,Attorney,10/27/2025,"1800000
+, .","1800000
+, ."

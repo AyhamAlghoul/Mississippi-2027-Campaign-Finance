@@ -1,0 +1,155 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+InKind,,,WatersTrucks,96EPlymouthRoad,Columbus,MS,39706,N/A,4/17/2025,"150000
+, .","150000
+, ."
+InKind,Mike,Waters,,497RidgeRoad,Columbus,MS,39705,President/WatersTrucks,4/17/2025,"75000
+.","75000
+."
+InKind,Michael,Waters,,497RidgeRoad,Columbus,MS,39705,VicePresident/WatersTrucks,4/17/2025,"75000
+.","75000
+."
+InKind,Ty,Crane,,6371ButlerRoad,Tupelo,MS,38801,President/FLCrane&Sons,4/17/2025,"150000
+, .","150000
+, ."
+Individual,Kirk,Graves,,204MorningsideS,Ridgeland,MS,39157,COO/BankPlus,4/18/2025,"25000
+.","25000
+."
+Individual,Kenneth,Estes,,146CountyRoad1119,Saltillo,MS,38866,Contractor / Self-employed,4/21/2025,"25000
+.","25000
+."
+Individual,Luke,Montgomery,,POBox37,Fulton,MS,38843,MontgomeryEnterprisesINC,4/21/2025,"250000
+, .","250000
+, ."
+Individual,Joseph,Marshall,,3407NightHawkCT,Tupelo,MS,38804,Owner/BarnesCrossingKia,4/21/2025,"1000000
+, .","1000000
+, ."
+Corporation,,,MikeSmithCattleCompanyINC,339EuclatubbaRd,Guntown,MS,38849,N/A,4/21/2025,"50000
+.","50000
+."
+PAC,,,"RenasantBankEmployeesVoluntary
+PoliticalCommittee",POBox709,Tupelo,MS,38802,N/A,4/21/2025,"100000
+, .","100000
+, ."
+LLC,,,WTConsultantsLLC,POBox774,Jackson,MS,39205,N/A,4/21/2025,"100000
+, .","100000
+, ."
+Corporation,,,DavisFord,904WMainStreet,Fulton,MS,38843,N/A,4/21/2025,"100000
+, .","100000
+, ."
+Individual,Chip,Crane,,POBox428,Fulton,MS,38843,CEO/FLCrane&Sons,4/21/2025,"250000
+, .","250000
+, ."
+Individual,Phillip,Whitehead,,POBox36,Tishomongo,MS,38872,Attorney / Self-employed,4/21/2025,"50000
+.","50000
+."
+Individual,Jeffrey,Chambers,,119RockCreekDrive,Tupelo,MS,38801,"President / Alliance Consumer Solutions, Inc.",4/21/2025,"100000
+, .","100000
+, ."
+LLC,,,NolanBrothersMotorSales,1478EMainStreet,Tupelo,MS,38804,N/A,4/21/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Kline Mechanical Systems, Inc.",POBox1216,Fulton,MS,38843,N/A,4/21/2025,"100000
+, .","100000
+, ."
+Individual,Phillip,Eaves,,1720PecanGrove,Tupelo,MS,38801,CEO/PHBiddingGroup,4/21/2025,"500000
+, .","500000
+, ."
+Individual,Drew,Bryant,,411RosesBluffDrive,Madison,MS,39110,"President / JFM Incorporated
+,",4/22/2025,"100000
+, .","100000
+, ."
+Individual,Richard,Hale,,110ClairemontCove,Ridgeland,MS,38157,Unemployed,4/23/2025,"250000
+, .","250000
+, ."
+"Other:
+Interest
+Income",,,RenasantBank,POBox4140,Tupelo,MS,38803,N/A,4/23/2025,"77454
+.",
+Individual,Chan,Patel,,5009BluffCove,Oxford,MS,38655,"Hotelier / Charter Road Hospitality, Inc.",4/25/2025,"1000000
+, .",
+LLC,,,"JSLLCDBAColdwellBanker
+SouthernRealEstate",3575TomWatsonDr,Saltillo,MS,38866,N/A,4/25/2025,"50000
+.","50000
+."
+LLC,,,"Corbitt Public Adjusting, LLC","412 Highway 90 Stc.4
+.","Bay St Louis
+.",MS,39520,N/A,4/25/2025,"100000
+, .","100000
+, ."
+Individual,Hastings,Puckett,,362LakeCastleRoad,Madison,MS,39110,PuckettMachineryCompany,4/25/2025,"150000
+, .","150000
+, ."
+PAC,,,"MississippiBeerDistributors
+Association Six-Pac Politicial Action
+Committee",POBox1132,Jackson,MS,39215,N/A,4/25/2025,"100000
+, .","100000
+, ."
+Individual,Kenny,Parker,,POBox13589,Jackson,MS,39236,CPA/ParkerAssociates,4/25/2025,"30000
+.","30000
+."
+Individual,Evelyn,Copeland,,1120IndependenceBlvd,Flowood,MS,39232,Retired,4/25/2025,"50000
+.","50000
+."
+LLC,,,"Elliott Closings, LLC",POBox2605,Madison,MS,39110,"Attorney / Elliott Law Firm, PLLC",4/25/2025,"100000
+, .","100000
+, ."
+Individual,Robert,Murphee,,1909PetitBoisStN,Jackson,MS,39211,Lawyer/Retired,4/25/2025,"100000
+, .","100000
+, ."
+Individual,Samuel,Lane,,2RiversCreekDrive,Jackson,MS,39211,Banker/FirstCommercialBank,4/25/2025,"50000
+.","50000
+."
+LLC,,,DashOilLLC,1021GluckstadtRoad#200B,Madison,MS,39110,N/A,4/25/2025,"500000
+, .","500000
+, ."
+Individual,"T Calvin
+.",Wells,,2509EastMassenaDrive,Jackson,MS,39211,Attorney/PhelpsDunbar,4/25/2025,"100000
+, .","100000
+, ."
+Individual,Brandt,Galloway,,106SweetbriarLane,Columbus,MS,39705,Insurance/GCM,4/28/2025,"25000
+.",
+Individual,John,Windsor,,"1218 N Fillmore Street
+.",Corinth,MS,38834,Attorney / Self-employed,4/29/2025,"100000
+, .","100000
+, ."
+Individual,Brian,Johnson,,113RosedowneDrive,Madison,MS,39110,InsuranceConsultant/MarshMcLennanAgency,4/29/2025,"100000
+, .","100000
+, ."
+Individual,Jared,Nelson,,POBox320088,Flowood,MS,39232,"FinancialAdvisor/
+NelsonConsultingGroup/Primerica",4/30/2025,"100000
+, .","100000
+, ."
+Individual,David,Williams,,690SpringLake,Pearl,MS,39208,CPA/CRIAdvisors,5/1/2025,"50000
+.","50000
+."
+Individual,Guy,White,,136WoodmontWay,Ridgeland,MS,39157,CEO/WhiteConstruction,5/1/2025,"100000
+, .",
+Individual,Michael,Wolf,,101HighpointeCt,Brandon,MS,39042,Attorney/ResnickandLouis,5/1/2025,"50000
+.","50000
+."
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,5/1/2025,"373541
+, .",
+Individual,Andrew,Stetelman,,1105OakleighDr,Hattiesburg,MS,39402,CRE Broker / Self-employed,5/2/2025,"100000
+, .","100000
+, ."
+Individual,Thomas,McMahon,,119GarrisonWay,Flowood,MS,39232,Owner / Self-employed,5/2/2025,"100000
+, .","100000
+, ."
+Individual,Rebecca,Ivison,,2631LakeCircle,Jackson,MS,39211,DeltaPropertyManangement,5/2/2025,"100000
+, .",
+Individual,LyndaAnn,Costas,,"1200 Meadowbrook Road 17
+,",Jackson,MS,39206,"Self-employed / Commercial Real
+EstateAgent&Investments",5/2/2025,"100000
+, .","100000
+, ."
+Individual,Greg,Hinkebein,,"125 Dumaine Pl
+.",Madison,MS,39110,Retired,5/2/2025,"25000
+.","25000
+."
+PAC,,,"ErgonStatePoliticalAction
+Committee",POBox1639,Jackson,MS,39211,N/A,5/2/2025,"100000
+, .","100000
+, ."

@@ -1,0 +1,159 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,Ben,Long,,1144PeachtreeSt,Corinth,MS,38834,Doctor/MagnoliaRegionalHealthCenter,2/14/2025,"25000
+.","25000
+."
+Individual,Jeremy,Hudson,,714JacksonSt,Corinth,MS,38834,Attorney/Wood&Carlton,2/14/2025,"100000
+, .","100000
+, ."
+Individual,Chip,WoodIII,,2905PinecrestCircle,Corinth,MS,38834,Alderman/CityofCorinth,2/14/2025,"50000
+.","50000
+."
+Individual,Bruce,Box,,POBox3475,Gulfport,MS,39505,CEO/IndustrialCorrosion,2/14/2025,"100000
+, .","100000
+, ."
+Individual,WmWard,Wicht,,"1636 Popps Ferry Rd Ste 231
+,",Biloxi,MS,39532,Self-employed / Sunbelt,2/16/2025,"50000
+.","50000
+."
+Individual,Karl,Steinberger,,4713ForrestStreet,MossPoint,MS,39563,"Attorney/
+Heidelberg, Steinberger, Burrow & Armer, PA",2/17/2025,"25000
+.","25000
+."
+"Other:
+Interest
+Income",,,OriginBank,POBox12868,Jackson,MS,39236,N/A,2/17/2025,"361119
+, .",
+Individual,Stephen,Burrow,,1202GalleryStreet,Pascagoula,MS,39581,"Attorney/
+Heidelberg, Steinberger, Burrow & Armer, PA",2/18/2025,"100000
+, .","100000
+, ."
+Individual,Lane,Armstrong,,"4706 N Harper Rd
+.",Corinth,MS,38372,Physician/MidsouthSpineandPain,2/18/2025,"100000
+, .","100000
+, ."
+Individual,Hoppy,Allred,,1117HellmersLane,OceanSprings,MS,39564,Architect / Self-employed,2/19/2025,"50000
+.","50000
+."
+Individual,Stewart,Rutledge,,1739UniversityAveSte116,Oxford,MS,38655,RealEstateDeveloper,2/21/2025,"50000
+.","50000
+."
+Individual,Christopher,Crowe,,POBox5007,Meridian,MS,39302,Owner/MagnoliaSteelCompany,2/21/2025,"250000
+, .","250000
+, ."
+Individual,Robbie,Hughes,,200DomincanDrApt1213,Madison,MS,3911,Retired,2/21/2025,"500000
+, .","500000
+, ."
+Individual,James,Hardin,,2330BeauChene,Biloxi,MS,39532,President/AladdinConstruction,2/21/2025,"50000
+.","50000
+."
+LLC,,,"AlbeNHopkinsSt
+Family Holdings, LLC",270124thAve,Gulfport,MS,39501,N/A,2/21/2025,"100000
+, .","100000
+, ."
+Individual,Ron,Barnes,,10600JordanRd,OceanSprings,MS,39565,CEO/CoastElectric,2/21/2025,"50000
+.","50000
+."
+Corporation,,,"Big D Enterprises, Inc.",5020SunplexDrive,OceanSprings,MS,39564,N/A,2/21/2025,"25000
+.","25000
+."
+Individual,Royce,Cumbest,,3025LumCumbestRd,MossPoint,MS,39562,Banking/Merchants&MarineBank,2/21/2025,"50000
+.","50000
+."
+Individual,Bruno,Milanese,,POBox1612,OceanSprings,MS,39564,President/BayPestControl,2/21/2025,"25000
+.",
+Individual,Peter,Abide,,436JordanDr,Biloxi,MS,39531,Attorney/CurrieJohnson,2/22/2025,"100000
+, .","100000
+, ."
+Individual,Jay,Donde,,810HeadStreet,SanFrancisco,CA,94132,Attorney/Salesforce,2/24/2025,"100000
+, .","100000
+, ."
+Individual,Sean,Wessel,,618SipseyRockRoad,CraneHill,AL,35053,President/LTCorporation,2/24/2025,"25000
+.","25000
+."
+InKind,,,GoldenNuggetHotelsandCasinos,151BeachBlvd,Biloxi,MS,39530,N/A,2/25/2025,"50000
+.","50000
+."
+Individual,Michael,Pettis,,4654thStreet,Gulfport,MS,39507,Attorney/Balch&Bingham,2/25/2025,"100000
+, .",
+Individual,Rimmer,Covington,,230014thStreet,Gulfport,MS,39501,Engineering/Rimmer,2/25/2025,"100000
+, .","100000
+, ."
+Individual,Jonathon,Jones,,605RueMaupesant,OceanSprings,MS,39564,SVP/GM/Caesars,2/25/2025,"50000
+.","50000
+."
+Individual,Roy,AndersonIV,,4242ndStreet,Gulfport,MS,39507,EVP/AnderCorp,2/26/2025,"50000
+.",
+Individual,James,Moody,,13200WestministerBlvd,Gulfport,MS,39503,VicePresident/EmployeeBenefitsConsultant,2/26/2025,"50000
+.","50000
+."
+Individual,Brandon,Payne,,13314KinderDr,Gulfport,MS,39503,Partner/ThePayneGroup,2/26/2025,"250000
+, .","250000
+, ."
+Individual,Russell,Nobile,,16CedarewoodLane,Gulfport,MS,39503,Attorney/JudicialWatch,2/26/2025,"50000
+.","50000
+."
+Individual,Dax,Alexander,,1224EBeachBlvd,Gulfport,MS,39501,Engineer/BMAEngineers,2/26/2025,"50000
+.","50000
+."
+Individual,Ben,Stone,,POBox130,Gulfport,MS,39502,Partner/Balch&BinghamLLP,2/26/2025,"50000
+.","50000
+."
+Corporation,,,GoldinHoldingCompany,"147231 Seaway Rd Ste 7005
+.,",Gulfport,MS,39503,N/A,2/26/2025,"50000
+.","50000
+."
+Individual,Peter,Wilson,,453CarmargueLn,Biloxi,MS,39531,Retired,2/26/2025,"50000
+.","50000
+."
+LLC,,,"Southeastern Outdoors, LLC",POBox376,Gautier,MS,39553,N/A,2/26/2025,"50000
+.","50000
+."
+Individual,Bradley,Patano,,147PittmanRd,OceanSprings,MS,39564,Principal/Machado,2/26/2025,"100000
+, .","100000
+, ."
+Individual,Leo,Manuel,,2067MauvillaCove,Biloxi,MS,39531,Partner/Balch&BinghamLLP,2/26/2025,"50000
+.","50000
+."
+Corporation,,,"Goodnight Terminal Services, Inc.",POBox3657,"Bay St Louis
+.",MS,39521,N/A,2/26/2025,"100000
+, .","100000
+, ."
+Individual,Moby,Solangi,,POBox207,Gulfport,MS,39502,"President&ExecutiveDirector/
+InstituteforMarineMammalStudies",2/26/2025,"100000
+, .","100000
+, ."
+Individual,Henry,DickIII,,2340NCountryClubLn,Biloxi,MS,39532,"Attorney / Barnes, Bailey, Janoush & Dick P .A
+, .",2/26/2025,"50000
+.","50000
+."
+Individual,Drew,Newsom,,1341Hwy1North,Greenville,MS,38701,CEO/NewsomInc,2/27/2025,"100000
+, .","100000
+, ."
+Individual,William,Seal,,POBox240,Pascagoula,MS,39553,CEO/Owner,2/28/2025,"50000
+.","50000
+."
+Individual,Jason,Graeber,,250BeauvoirRoadSuite4C,Biloxi,MS,39531,Attorney / Self-employed,2/28/2025,"25000
+.",
+Individual,Bart,Edmiston,,607RueDauphine,OceanSprings,MS,39564,Physician / Self-employed,2/28/2025,"100000
+, .","100000
+, ."
+Individual,Michael,Davis,,936TommyMunroDrive,Biloxi,MS,39532,Plastic Surgeon / Self-employed,2/28/2025,"25000
+.","25000
+."
+Individual,Clark,Carter,,1378MarathonPointe,GlenAllen,MS,38744,Farmer / Self-employed,2/28/2025,"25000
+.","25000
+."
+Individual,Roger,Hancock,,POBox207,Bentonia,MS,39040,"President / W .S Red Hancock Inc.
+.",2/28/2025,"500000
+, .","500000
+, ."
+Individual,Clinton,Davis,,POBox865,FriarsPoint,MS,38631,Attorney / Self-employed,2/28/2025,"250000
+, .","250000
+, ."
+Individual,David,Allen,,100ArborLane,Indianola,MS,38751,"SeniorVicePresident/
+Consolidated Catfish Producers, LLC",2/28/2025,"100000
+, .","100000
+, ."
+Individual,John,Dean,,PODrawer272,Leland,MS,38756,"Realtor / Self-employed - Landmart , Inc.",2/28/2025,"50000
+.",

@@ -1,0 +1,36 @@
+Col0,Full Name,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,"Aggregate
+YTD"
+Source,First,Last,,Mailing Address,City,State,Zip,Occupation/Employer,Date,Amount,
+Individual,Doug,Deason,,10134 Waller Dr,Dallas,TX,75229,Investor / Self-employed,12/31/2025,"1000000
+, .","1000000
+, ."
+Individual,Darwn,Deason,,3953 Maple Ave Ste 150,Dallas,TX,75219,Investor / Self-employed,12/31/2025,"2000000
+, .","2000000
+, ."
+Individual,Kent,Nicaud,,849 E Scenic Dr,Pass Christian,MS,39571,President & CEO / Memorial Health System Hospital,12/31/2025,"250000
+, .","1250000
+, ."
+Individual,Daniel,Berger,,1818 Market Street,Philadelphia,PA,19103,Attorney / Berger Montague,12/31/2025,"500000
+, .","500000
+, ."
+Individual,Trey,Bobinger III,,PO Box 3015,Jackson,MS,39207,Lobbyist / Self-employed,12/31/2025,"50000
+.","50000
+."
+Corporation,,,"M-D Medical Services, Inc.",PO Box 320381,Flowood,MS,39232,N/A,12/31/2025,"50000
+.","50000
+."
+Individual,Vicki,Leggett,,215 Lynwood Circle,Hattiesburg,MS,39402,,12/31/2025,"20000
+.","20000
+."
+Individual,Gregory,Rader,,PO Box 9147,Columbus,MS,39705,Executive Chairman / Columbus Recycling Corporation,12/31/2025,"500000
+, .","500000
+, ."
+"Other:
+Interest
+Income",,,First Commercial Bank,PO Box 12868,Jackson,MS,39236,N/A,12/31/2025,"328697
+, .","1195479
+, ."
+,,,,,,,,TOTALITEMIZEDCONTRIBUTIONS,,"$ 1 ,605 ,222 .19","$ 1 ,605 ,222 .19"
+,,,,,,,,TOTAL NON-ITEMIZED CONTRIBUTIONS,,"$ 980094
+, .",
+,,,,,,,,TOTALCONTRIBUTIONS,,"$ 1 ,615 ,023 .13",

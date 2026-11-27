@@ -1,0 +1,152 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,John,Dean,,PODrawer272,Leland,MS,38756,"Realtor / Self-employed - Landmart , Inc.",3/12/2025,"50000
+.","100000
+, ."
+Individual,Edwin,Nordan,,186OakDrie,Greenville,MS,38701,Veternarian/GreenvilleAnimalClinic,3/12/2025,"250000
+, .","250000
+, ."
+Partnership,,,"Sayle Sandifer & Johnson, LLP",POBox4700,Greenville,MS,38704,N/A,3/12/2025,"50000
+.","50000
+."
+Individual,Elvin,Yawn,,4345Hwy 61S,Clarksdale,MS,38614,"President/SouthernDuplicating&The
+ImageSpecialistCompany",3/12/2025,"1000000
+, .","1000000
+, ."
+Individual,Samuel,Miller,,316NRubyAve,Ruleville,MS,38771,CEO/NorthSunflowerMedicalCenter,3/12/2025,"50000
+.","50000
+."
+Individual,Andy,Anderson,,525ParkwayAvenue,RollingFork,MS,39159,Retired,3/12/2025,"50000
+.","50000
+."
+Individual,Marlon,Nichols,,115WestRaceStreet,RollingFork,MS,39159,MSSAA/LandO'Lakes,3/12/2025,"50000
+.","50000
+."
+Individual,Marcus,Hooker,,"37 Lake Lee Rd
+.",Greenville,MS,38701,Engineer/HookerEngineeringServices,3/12/2025,"250000
+, .","250000
+, ."
+Individual,Adam,Dial,,9800BriarcrestLane,Vancleave,MS,39565,Manager/AequilibriumConsulting,3/14/2025,"50000
+.","50000
+."
+Corporation,,,Pilger Title Co.,1406BienvilleBlvd,OceanSprings,MS,39564,N/A,3/14/2025,"500000
+, .","500000
+, ."
+LLC,,,"Rovira Investments, LLC",4302ChicotSt,Pascagoula,MS,39581,N/A,3/14/2025,"500000
+, .","500000
+, ."
+Individual,Milton,SunbeckJr,,37TownCreekRd,WestPoint,MS,39773,Owner / Southern Ionics Inc.,3/14/2025,"100000
+, .","100000
+, ."
+Individual,David,Hardy,,1091TommyMunroDrive,Biloxi,MS,39532,Architect/EGHArchitects,3/14/2025,"50000
+.","50000
+."
+Corporation,,,Wei Management Co.,133SouthMoundStreet,Grenada,MS,38901,N/A,3/14/2025,"100000
+, .","100000
+, ."
+Individual,Frank,Johnson,,610DunklinAve,Greenwood,MS,38930,Engineer/TheJohnsonMcAdamsFirmPA,3/14/2025,"50000
+.",
+Individual,Jimmy,McClellan,,863BogueRoad,Boyle,MS,38730,President/SecurityServices,3/14/2025,"50000
+.","50000
+."
+Individual,Charlie,ThomasII,,POBox98,Shuqualak,MS,39361,Management / Shuqualak Lumber Co.,3/14/2025,"250000
+, .","250000
+, ."
+Individual,Dale,Pierce,,POBox201,Aberdeen,MS,39730,CPA / Self-employed,3/14/2025,"100000
+, .","100000
+, ."
+Individual,Clint,Dunn,,9347CountyRd142,IttaBena,MS,38941,Farmer/DunnFarms,3/14/2025,"100000
+, .","100000
+, ."
+Individual,Bill,Russell,,POBox9180,Columbus,MS,39705,Owner/BillRussellFord,3/14/2025,"250000
+, .","250000
+, ."
+Individual,Gavin,Schmidt,,421PostLn,Biloxi,MS,39531,"AssistantGeneralManager&ChiefFinancialOfficer/
+GoldenNuggettBiloxi",3/17/2025,"25000
+.","25000
+."
+Individual,Mike,Dozier,,POBox217,Fulton,MS,38843,CertifiedPublicAccountant,3/21/2025,"50000
+.","50000
+."
+Individual,Wayne,Washington,,"POBox1723
+1200WestSunflowerRd",Tupelo,MS,38802,WashingtonInsuranceAgency,3/21/2025,"50000
+.","50000
+."
+Individual,Matt,Wesson,,2445GreenwichParkCir,Tupelo,MS,38804,Retired,3/21/2025,"250000
+, .","250000
+, ."
+Individual,David,Allen,,711DelmasAvenue,Pascagoula,MS,39567,"Attorney/
+Heidelberg, Steinberger, Burrow & Armer, P .A
+.",3/21/2025,"60000
+.","60000
+."
+Corporation,,,"Robinson Electric Company, Inc.",POBox236,Cleveland,MS,38732,N/A,3/21/2025,"100000
+, .","100000
+, ."
+Individual,Tyler,Cannon,,513ReedDr,Cleveland,MS,38732,GeneralManager/CannonFordofCleveland,3/21/2025,"200000
+, .","200000
+, ."
+Individual,Anderson,Thomas,,3234JeffersonStreet,Macon,MS,39341,"Vice President / Shuquaklak Lumber Company, Inc.",3/24/2025,"50000
+.","50000
+."
+"Other:
+Interest
+Income",,,HancockWhitney,POBox4019,Gulfport,MS,39502,N/A,3/25/2025,"354586
+, .","354586
+, ."
+Corporation,,,"McReynolds Orthodontics P .A
+.",16861EastMain,Louisville,MS,39339,N/A,3/25/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Franks, Franks, Wilemon & Hagood
+,
+PA
+. .",POBox731,Tupelo,MS,38802,N/A,3/25/2025,"100000
+, .","100000
+, ."
+"Other:
+Reimbursement",Shadrack,White,,504ShalomWay,Flowood,MS,39232,StateAuditor/StateofMississippi,3/25/2025,"4500
+.",
+Individual,Matt,Bogue,,433GreenbriarDrive,Columbus,MS,39705,President/DutchOilCompany,3/26/2025,"50000
+.","50000
+."
+Individual,Jim,Wamble,,88CarlisleDr,WestPoint,MS,39773,"FoundingPartner/
+Plum Creek Evironmental Technologies, LLC",3/26/2025,"100000
+, .","100000
+, ."
+Individual,Amy,Bogue,,3600BluecuttRoad,Columbus,MS,39705,CEO/AllegroFamilyClinic,3/26/2025,"50000
+.","50000
+."
+LLC,,,PlumCreekEnvironmental,1302EastIndustrialAccessRoad,WestPoint,MS,39773,N/A,3/27/2025,"150000
+, .","150000
+, ."
+Individual,Joseph,Estess,,308MonaghanStreet,Tupelo,MS,38804,Unemployed,3/27/2025,"100000
+, .","100000
+, ."
+Individual,Wade,Litton,,110EWilson,Greenwood,MS,38930,GeneralManager/WadeIncorporated,3/28/2025,"50000
+.","50000
+."
+Individual,Andrew,Lee,,133AnnsleyCove,Cleveland,MS,38732,LoanOfficer/GuarantyBank&TrustCompany,3/28/2025,"25000
+.","25000
+."
+Individual,Lex,Taylor,,"15322 W Main St
+.",Louisville,MS,39339,CEO/TheTaylorCompany,3/28/2025,"250000
+, .",
+Individual,John,Bean,,515GreenbriarDr,Columbus,MS,39705,"RestaurantManagement/
+University Management Inc.",3/31/2025,"100000
+, .","100000
+, ."
+Individual,BJ,Cnaup,,102FrancisDrive,Fulton,MS,38843,Importer/Wholesaler/TremontFloral,3/31/2025,"25000
+.","25000
+."
+Individual,Gary,Butler,,113DerbyshireRoad,Starkville,MS,39759,CEO / Camgian Corp.,4/1/2025,"50000
+.","50000
+."
+Individual,James,Stafford,,POBox1216,WestPoint,MS,39773,"CPA / Watkins, Ward & Stafford PLLC
+,",4/1/2025,"50000
+.","50000
+."
+Individual,Andrew,George,,"528 Steele Rd
+.",Starkville,MS,39759,WealthAdvisor/Regions,4/1/2025,"50000
+.","50000
+."

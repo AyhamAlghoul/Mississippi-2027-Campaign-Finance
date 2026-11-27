@@ -1,0 +1,169 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,Mike,Guel,,POBox1045,Gulfport,MS,39502,"CPA / Wright Ward Hatten and Guel
+, ,",11/7/2025,"10000
+.","10000
+."
+Individual,Kenny,Gowen,,1602GrandOaksBlvd,Oxford,MS,38655,"Business Owner / Charter Medical LLC
+,",11/7/2025,"50000
+.","50000
+."
+Individual,Robert,Willis,,POBox160,Grenada,MS,38902,"ProfessionalCivilEngineer/
+Willis Engineering, Inc.",11/7/2025,"172500
+, .","172500
+, ."
+Individual,Karl,Grubb,,1810StriderRd,Tillatoba,MS,38961,Engineer/WillisEngineering,11/7/2025,"77500
+.","77500
+."
+Individual,Jamie,Smith,,POBox381,Merigold,MS,38759,Owner/McCartyPottery,11/7/2025,"25000
+.",
+Individual,Paul,Belenchia,,203StIvesLane,Hernando,MS,38632,Retired,11/7/2025,"100000
+, .","125000
+, ."
+LLC,,,"Truck Market LLC
+,",8680WestSandridgeRoad,OliveBranch,MS,38654,N/A,11/7/2025,"1000000
+, .","1000000
+, ."
+Individual,Carolyn,Stevens,,126SouthBelzoniSt,Isola,MS,38754,ConsolidatedCatfishProducts,11/7/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Shifflett Enterprises Inc.
+D/B/ADomino'sPizza",POBox236,OliveBranch,MS,38654,N/A,11/7/2025,"50000
+.","50000
+."
+InKind,Jim,Rasberry,,483Walter'sLoop,Laurel,MS,39443,RasberryFinancialServices,11/7/2025,"165000
+, .","165000
+, ."
+Individual,Butch,Stewart,,POBox1703,Natchez,MS,39121,Real Estate / Self-Employed,11/9/2025,"50000
+.","50000
+."
+InKind,,,NicaudRestaurantGroup,108CourtStreet,BaySaintLouis,MS,39520,N/A,11/11/2025,"202200
+, .","202200
+, ."
+Individual,John,Ball,,210MainStreet,Natchez,MS,3912,Attorney,11/12/2025,"100000
+, .","100000
+, ."
+Individual,John,JunkinII,,505NPearlStreet,Natchez,MS,39120,Attorney,11/12/2025,"100000
+, .","100000
+, ."
+Individual,Doug,Jordan,,18LawrenceRd,Natchez,MS,39120,Executive/CedarGrovePlantation,11/12/2025,"250000
+, .","250000
+, ."
+Corporation,,,TheSelfFoundation,POBox367,Marks,MS,38646,N/A,11/12/2025,"100000
+, .","100000
+, ."
+Individual,Don,Newcomb,,1108SouthLamarBoulevard,Oxford,MS,38655,Unemployed,11/12/2025,"500000
+, .","500000
+, ."
+Individual,Michael,VanVeckhoven,,45259thAvenue,Meridian,MS,39305,"Owner / New South Inc.
+,",11/13/2025,"250000
+, .","250000
+, ."
+Individual,Laura,Pierce,,POBox405,Hernando,MS,38632,Unemployed,11/13/2025,"50000
+.","50000
+."
+Individual,William,Nowlin,,382MainStreet,Ecru,MS,38841,President/AffordableEmployeeBeneifts,11/13/2025,"100000
+, .","100000
+, ."
+InKind,Sim,Mosby,,208SouthUnionStreet,Natchez,MS,39120,SilasandSimmons,11/14/2025,"85000
+.","85000
+."
+Individual,RShaw,MatthewsJr,,9153RidgeRd,Gulfport,MS,39503,Dredger / Matthew Bros. Dredge,11/14/2025,"100000
+, .","100000
+, ."
+Individual,Charles,Bell,,733N5thAve,Laurel,MS,39440,ProductionManager/PecoFoods,11/14/2025,"50000
+.","50000
+."
+PAC,,,MMHA-PAC,"POBox320369
+1001AirportRd",Flowood,MS,39232,N/A,11/14/2025,"100000
+, .","100000
+, ."
+Individual,Joelyon,Holtzman,,2724BriarwoodCircle,MossPoint,MS,39563,FirstFederal,11/14/2025,"25000
+.","25000
+."
+Corporation,,,AntonRealty&AppraisalsInc,1634Highway15N,Nesbit,MS,38651,N/A,11/14/2025,"25000
+.","25000
+."
+Individual,Nicholas,Manley,,2470CumberlandDrive,Southaven,MS,38672,ButlerSnowOmaraStevens&Cannada,11/14/2025,"50000
+.","50000
+."
+LLC,,,AmericanServicesLLC,2281StatelineRdW,Southaven,MS,38671,N/A,11/14/2025,"250000
+, .","250000
+, ."
+Individual,Lance,Smith,,1593RanchRd,Hernando,MS,38632,MotorcyclePartsManufacturing,11/14/2025,"100000
+, .","100000
+, ."
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,11/15/2025,"51392
+.","1486212
+, ."
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,11/16/2025,"103397
+, .",
+Individual,ChrisF,Collins,,225SouthBolivarAvenue,Cleveland,MS,38732,"GeneralContrator/
+Roy Collins Construction Co., Inc.",11/17/2025,"100000
+, .","100000
+, ."
+InKind,Jason,Coleman,,4036RobertsonGinRd,Hernando,MS,38632,Dentist/TheChildren'sDentalCenter,11/17/2025,"35000
+.","35000
+."
+Individual,James,Robertson,,317GusGreenRoad,Flora,MS,39071,Unemployed,11/18/2025,"250000
+, .","350000
+, ."
+Individual,Wallace,Carter,,1892CourtneyLane,Biloxi,MS,39532,CEO/TCBWaste,11/19/2025,"500000
+, .","500000
+, ."
+Individual,Michael,Aguzzi,,805CrosbyRd,Cleveland,MS,38732,Farmer / Self-Employed,11/19/2025,"50000
+.","50000
+."
+Individual,Jagdeo,Singh,,4ShamroqueDrive,Laurel,MS,39440,CEO/Alliancedistributors,11/19/2025,"100000
+, .","100000
+, ."
+Individual,Bruno,Milanese,,6820WashingtonAve,OceanSprings,MS,39564,President/BayPestControl,11/19/2025,"50000
+.","75000
+."
+PAC,,,TourismMississippiPAC,POBox2745,Madison,MS,39130,N/A,11/21/2025,"100000
+, .","100000
+, ."
+Individual,James,Cashion,,811Highway305S,OliveBranch,MS,38654,Construction / Self-employed,11/21/2025,"50000
+.","50000
+."
+LLC,,,EasomHardwareCompanyLLC,POBox108,Sebastopol,MS,39359,N/A,11/21/2025,"100000
+, .","100000
+, ."
+LLC,,,AllstarRecoveryLLC,POBox1878,Natchez,MS,39121,N/A,11/21/2025,"250000
+, .","250000
+, ."
+Individual,John,Sneed,,141BayouCir,Gulfport,MS,39507,Partner/StewartSneed&Hewes,11/21/2025,"500000
+, .","500000
+, ."
+Individual,Tim,Morgan,,112ElaineCircle,Hattiesburg,MS,39402,Retired,11/21/2025,"25000
+.","25000
+."
+Individual,Lew,Yoder,,POBox1842,Laurel,MS,39441,"Attorney/
+Gilchrist Yoder Yoder Leggett & Thames, PLLC",11/21/2025,"100000
+, .","100000
+, ."
+Corporation,,,"MOCO Inc.
+,","603 Northpark Dr., Ste 100",Ridgeland,MS,39157,N/A,11/21/2025,"100000
+, .","100000
+, ."
+Individual,John,Elliott,,POBox2605,Madison,MS,39130,"Attorney / Elliott Law Firm, PLLC",11/21/2025,"100000
+, .","100000
+, ."
+Individual,Jeremy,Felder,,25TownCenterSquare,Hattiesburg,MS,39402,Executive/Chancellor,11/21/2025,"100000
+, .","100000
+, ."
+"Other:
+Interest
+Income",,,OriginBank,POBox12868,Jackson,MS,39236,N/A,11/25/2025,"312416
+, .","734435
+, ."
+Individual,Scott,Coopwood,,POBox117,Cleveland,MS,38732,CoopwoodCommunications,11/26/2025,"50000
+.","50000
+."
+Individual,Johnny,McRight,,2481Stonebridge,Greenville,MS,38701,Owner&Founder/DeltAg,11/26/2025,"500000
+, .","500000
+, ."

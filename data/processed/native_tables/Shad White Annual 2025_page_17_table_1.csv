@@ -1,0 +1,185 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,Neal,Wise,,4371NorthHoneysuckleLane,Jackson,MS,39211,Owner/NextGenSafety,12/15/2025,"100000
+, .","100000
+, ."
+Individual,Tom,Kline,,7050Hwy25North,Fulton,MS,38843,MechanicalContractor/KlineMechanical,12/16/2025,"50000
+.","50000
+."
+Individual,Margaret,Arnold,,POBox15428,Hattiesburg,MS,39404,Retired,12/17/2025,"25000
+.","25000
+."
+Individual,Kelley,"Williams, Jr",,2030EastoverDrive,Jackson,MS,39210,"Greenover Managers, LLC",12/19/2025,"1000000
+, .","1000000
+, ."
+Individual,JKelley,Williams,,4072BoxwoodCircle,Jackson,MS,39211,"Greenover Managers, LLC",12/19/2025,"750000
+, .","750000
+, ."
+Individual,George,Williams,,380WhippoorwillLn,Ridgeland,MS,39157,"Greenover Managers, LLC",12/19/2025,"750000
+, .","750000
+, ."
+LLC,,,JADAFinancialLLC,602SpringridgeRd,Clinton,MS,39056,N/A,12/19/2025,"1000000
+, .","1000000
+, ."
+Corporation,,,"Arriva - Fulton Telephone
+Company, Inc.",POBox1680,BaySprings,MS,39422,N/A,12/19/2025,"100000
+, .","100000
+, ."
+PAC,,,"MississippiDental
+PoliticalActionCommittee",439BKatherineDrive,Flowood,MS,39232,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,CLH Consulting Inc.,104NoahsMillRd,Madison,MS,39110,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Matthew,Majure,,125CherryHillsDrive,Jackson,MS,39211,CapitolResources,12/19/2025,"50000
+.","50000
+."
+PAC,,,"Focus PAC Inc.
+,","301 Demonbreun St Unit 401
+.,",Nashville,TN,37201,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Kent,Nicaud,,849EScenicDr,PassChristian,MS,39571,Executive/MemorialHealthSystem,12/19/2025,"250000
+, .","250000
+, ."
+PAC,,,OptometryforProgress,141ExecutiveDriveSuite5,Madison,MS,39110,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,PMIUSCorporateServices,2350KernerBoulevardSuite250,SanRafael,CA,94901,N/A,12/19/2025,"100000
+, .","100000
+, ."
+PAC,,,"LendersPolitical
+ActionCommittee",POBox5004,Jackson,MS,39296,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,"J Steve
+.",Nail,,104NoahsMillRd,Madison,MS,39110,IntervestCorporation,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,TheFriedkinGroup,POBox441887,Houston,TX,77244,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Clare,Hester,,104NoahsMillRd,Madison,MS,39110,Founder/CapitolResourcesLLC,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,"RepublicServices
+LE03-Awin Management Inc",18500NorthAlliedWay,Phoenix,AZ,85054,N/A,12/19/2025,"100000
+, .","100000
+, ."
+PAC,,,CapitolResourcesPAC,200NCongressStSuite300,Jackson,MS,39201,N/A,12/19/2025,"750000
+, .","1000000
+, ."
+LLC,,,Watkins&EagerPLLC,POBox650,Jackson,MS,39205,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Jeff,Martin,,264WildwoodTrail,Petal,MS,39465,Owner/JeffMartinAuctioneers,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,HuntingtonIngallsIndustries,POBox149,Pascagoula,MS,39566,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,"B T
+. .",Steadman,,POBox12761,Jackson,MS,39236,VacuumTruckRentals,12/19/2025,"250000
+, .","250000
+, ."
+Corporation,,,"Atwood Fence Company, Inc.",POBox565,Kosciusko,MS,39090,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Don,Underwood,,1111FisherParkSt,Brookhaven,MS,39601,"Metis Services, LLC",12/19/2025,"25000
+.","25000
+."
+Individual,"M E
+. .",Copeland,,1120IndependenceBlvd,Flowood,MS,39232,Unemployed,12/19/2025,"500000
+, .","500000
+, ."
+PAC,,,"APAC - Mississippi , Inc.",POBox24508,Jackson,MS,39225,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,Merchants&FarmersBank,POBox278,Baldwyn,MS,38824,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Paul,Moore,,5500SpringridgeRd,Raymond,MS,39154,CertifiedPublicAccountant,12/19/2025,"50000
+.","50000
+."
+PAC,,,ENPACMississippi,POBox1640,Jackson,MS,39215,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Corporation,,,BNSFRailwayCorporation,"2500 Lou Menk Drive, AOB-2",FortWorth,TX,76131,N/A,12/19/2025,"100000
+, .","100000
+, ."
+Individual,Lee,Atkins,,5TwelveOaksPlace,Madison,MS,39110,Pharmacist-Owner / Homecare Plus Inc,12/21/2025,"250000
+, .","450000
+, ."
+Individual,Mike,Wamble,,165CottonGinLane,Saltillo,MS,38866,Manufacturer/PlumCreekEnvironmental,12/22/2025,"25000
+.","25000
+."
+Individual,Pete,Blakeney,,243GraftonRoad,Laurel,MS,39443,Business / Self-employed,12/22/2025,"50000
+.","50000
+."
+Individual,Marc,Walker,,4065BoxwoodCircle,JACKSON,MS,39211,Consultant/WalkerMedicalLLC,12/22/2025,"100000
+, .","100000
+, ."
+Individual,Chan,Patel,,20CountyRoad413,Oxford,MS,38655,"Hotelier / Charter Road Hospitality, Inc",12/23/2025,"1000000
+, .","2100000
+, ."
+Individual,Jill,Landrum,,POBox3086,Madison,MS,39130,Partner/Primerica,12/23/2025,"100000
+, .","100000
+, ."
+Individual,Ronald,Roundtree,,1388ALivingstonVernonRoad,Flora,MS,39071,Engineer/Roundtree&Associates,12/23/2025,"100000
+, .","200000
+, ."
+Individual,Jamie,Smith,,POBox381,Merigold,MS,38759,Owner/McCartyPottery,12/24/2025,"10000
+.","60000
+."
+Individual,Kade,Moody,,"661 Sunnybrook Road Suite 100
+,",Ridgleland,MS,39157,CPA/BDOGovernmentServices,12/29/2025,"150000
+, .","150000
+, ."
+Individual,Brandt,Galloway,,106SweetbriarLane,Columbus,MS,39705,Insurance/GCM,12/29/2025,"50000
+.","75000
+."
+Individual,Charles,Johnson,,19SaintAndrewsDrive,Jackson,MS,39211,"Geologist / McGowan Working Partners, Inc.",12/30/2025,"25000
+.","35000
+."
+Individual,Roy,AndersonIV,,4242ndStreet,Gulfport,MS,39507,EVP/AnderCorp,12/30/2025,"50000
+.","150000
+, ."
+Individual,Donnie,Saucier,,28WindanceDrive,Carriere,MS,39426,Investigations / Self-employed,12/30/2025,"25000
+.","25000
+."
+Individual,Randall,Long,,3201NorthMadisonSt,Corinth,MS,38834,President/LongDistributors,12/31/2025,"100000
+, .","200000
+, ."
+LLC,,,"GulfportHighlands
+Office Site I LLC
+,",POBox1267,Hattiesburg,MS,39403,N/A,12/31/2025,"1000000
+, .","1000000
+, ."
+Individual,Stephen,Forbes,,119HiddenOaksTrl,Ridgeland,MS,39157,BDOUSA,12/31/2025,"650000
+, .","650000
+, ."
+Individual,Bruce,Walt,,108HickoryCove,Brandon,MS,39047,BDOUSA,12/31/2025,"100000
+, .","100000
+, ."
+Individual,Timothy,Smith,,5075CantonHeightsDr,Jackson,MS,39211,CPA,12/31/2025,"100000
+, .","100000
+, ."
+Individual,Gregg,Gibbes,,3LakeHeritageRd,Laurel,MS,39443,CEO/SCRMC,12/31/2025,"50000
+.","50000
+."
+Individual,Bennett,Turnage,,2540EastoverDr,Jackson,MS,39211,JAMASCapitalManagement,12/31/2025,"100000
+, .","100000
+, ."
+PAC,,,ProsperityPACLLC,POBox1869,Brandon,MS,39043,N/A,12/31/2025,"250000
+, .","250000
+, ."
+Individual,Bill,Dalton,,POBox1386,Corinth,MS,38835,Insurance,12/31/2025,"25000
+.","50000
+."
+LLC,,,Gouras&AssociatesLLC,POBox1465,Ridgeland,MS,39158,N/A,12/31/2025,"250000
+, .","250000
+, ."
+Corporation,,,"M-d Medical Services, Inc.",POBox320381,Flowood,MS,39232,N/A,12/31/2025,"50000
+.","50000
+."

@@ -1,0 +1,163 @@
+Col0,ReportingName,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,Aggregate
+Source,First,Last,Company,MailingAddress,City,State,Zip,OccupationorEmployer,Date,Amount,YTD
+Individual,Jack,MuirheadJr,,102 Farm View Dr. Apt 1403,Oxford,MS,39655,"DirectorofCorporateAccounts/
+StriblingEquipment",5/9/2025,"50000
+.","50000
+."
+Individual,Mary,Patton,,235NorthCastleDrive,Madison,MS,39110,"Attorney / Biggs, Ingram & Solop, PLLC",5/9/2025,"50000
+.","50000
+."
+Individual,James,CoxIII,,103LangfordDr,Brandon,MS,39047,Director/TaraPharmacy,5/9/2025,"50000
+.","50000
+."
+Corporation,,,Sage Advice Inc.,POBox1845,Madison,MS,39130,N/A,5/9/2025,"50000
+.","50000
+."
+Individual,Jeffrey,Peoples,,180RollingMeadowsRoad,Ridgeland,MS,39157,GeneralContractor/PeoplesConstructionCorp,5/9/2025,"50000
+.","50000
+."
+Corporation,,,"CornerstoneGovernment
+Affairs, Inc.","800 Maine Aveue, SW 7th Floor
+,",Washington,DC,20024,N/A,5/9/2025,"100000
+, .","100000
+, ."
+Corporation,,,DevelArmsApartments,POBox1825,Brandon,MS,39043,N/A,5/9/2025,"100000
+, .","100000
+, ."
+LLC,,,"Kinetic Staffing, LLC",POBox55914,Jackson,MS,39296,N/A,5/9/2025,"100000
+, .","100000
+, ."
+Partnership,,,"Jones Walker L .L .P
+.",3100NorthStateStreet,Jackson,MS,39216,N/A,5/9/2025,"100000
+, .","100000
+, ."
+PAC,,,"MississippiREALTORS
+PoliticalActionCommittee",POBox32100,Flowood,MS,39232,N/A,5/9/2025,"100000
+, .","100000
+, ."
+Individual,Gloria,Walker,,3974 Dogwood Dr.,Jackson,MS,39211,Retired,5/9/2025,"150000
+, .","200000
+, ."
+PAC,,,CapitolResourcesPAC,"200 North Congress Street
+,
+Suite500",Jackson,MS,39201,N/A,5/9/2025,"250000
+, .",
+PAC,,,"MississippiHealthCare
+PoliticalActionCommitteeLLC",303BraneRoad,Ridgeland,MS,39157,N/A,5/9/2025,"250000
+, .","250000
+, ."
+Individual,Leah,Ferretti,,100CamdenCove,Madison,MS,39110,Self-employed / All Around Awesome Individual,5/9/2025,"25000
+.","25000
+."
+LLC,,,"CNCLTC LLC
+.",13NorthtownDriveSuite220,Jackson,MS,39211,N/A,5/9/2025,"100000
+, .","100000
+, ."
+Individual,Nathan,Cummins,,213LakeForestLane,Clinton,MS,39056,"CPA / May & Company, LLP",5/14/2025,"50000
+.","50000
+."
+Individual,Catherine,Feibelman,,110MonumentPlace,Vicksburg,MS,39180,"CPA & Partner / May & Company, LLP",5/15/2025,"25000
+.","25000
+."
+Individual,James,Armstrong,,303HynesStreet,Vicksburg,MS,39180,CPA/May&Company,5/15/2025,"50000
+.","50000
+."
+Individual,Bruce,Kirkland,,605SteedRoad,Ridgeland,MS,39157,RealEstate/KirklandProperties,5/15/2025,"100000
+, .","100000
+, ."
+Individual,Trey,Pittman,,116RosedowneRoad,Madison,MS,39110,CEO/GovEase,5/15/2025,"250000
+, .","250000
+, ."
+InKind,Ron,Savell,,22 Millbranch Rd .; Suite 800,Hattiesburg,MS,39402,Oowner/MugshotsGrillandBar,5/15/2025,"42834
+.","42834
+."
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,5/15/2025,"117526
+, .",
+"Other:
+Interest
+Income",,,CitizensNationalBank,114GrandviewBlvd,Madison,MS,39110,N/A,5/16/2025,"296013
+, .",
+Individual,Austin,Smith,,18HoneyFarmLane,Petal,MS,39465,Beekeper / Self-employed,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Benjamin,Hinton,,2532EastParcMonceauDrive,Tupelo,MS,38804,Physician/NMMC,5/16/2025,"50000
+.","50000
+."
+Individual,MichealA,Bradshaw,,"327 Tatum Camp Rd
+.",Purvis,MS,39475,Manager/TheGrove,5/16/2025,"50000
+.","50000
+."
+Individual,Thomas,Dews,,"1515 S 40th Ave. PH
+. .",Hattiesburg,MS,39402,President/DewsFoundry,5/16/2025,"50000
+.","50000
+."
+Individual,Joseph,TatumJ,,515Bonhomie,Hattiesburg,MS,39401,Vice President / Loresco Inc.,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Richard,Przybelski,,59BeverlyHillsLoop,Petal,MS,39465,Retired,5/16/2025,"25000
+.",
+Individual,Nick,Welch,,POBox292,Laurel,MS,39441,Owner/EasternEnergyServicesInc,5/16/2025,"1000000
+, .","1000000
+, ."
+Individual,Danny,Mason,,314MasronTriggRoad,Seminary,MS,39479,"Co-Owner / Mason Forest Products, Inc.",5/16/2025,"100000
+, .","100000
+, ."
+Individual,Derek,Arrington,,1101S34thAve,Hattiesburg,MS,39402,Attorney / Self-employed,5/16/2025,"25000
+.","25000
+."
+LLC,,,"Carr, Riggs & Ingram",POBox2418,Ridgeland,MS,39158,N/A,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Patrick,McKenzie,,POBox278,Ellisville,MS,39437,Mechanical Contractor / Self-employed,5/16/2025,"500000
+, .","500000
+, ."
+Individual,Rick,Norton,,232SteelmanRoad,Hattiesburg,MS,39402,Attorney / Bryan Nelson. P .A,5/16/2025,"50000
+.","50000
+."
+Individual,Christopher,Spence,,POBox1611,Hattiesburg,MS,39403,"Owner / Diligentia, LLC",5/16/2025,"50000
+.","50000
+."
+Individual,Elton,Sims,,517 Florence Dr.,Madison,MS,39110,Partner-In-Charge / Carr Riggs & Ingram,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Myles,Parker,,POBox1005,Jackson,MS,39215,Attorney/CarrollWarren&ParkerPLLC,5/16/2025,"200000
+, .","200000
+, ."
+Individual,Natalie,Wiggins,,202 Comanche Dr.,Hattiesburg,MS,39402,Realtor / Self-employed,5/16/2025,"50000
+.","50000
+."
+Individual,Joseph,May,,POBox2189,Madison,MS,39130,Partner/CarrRiggs&Ingram,5/16/2025,"100000
+, .","100000
+, ."
+Corporation,,,CitizensBank,"POBox232
+814MainStreet",Columbia,MS,39429,N/A,5/16/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Kimmel Aviation Insurance Agency,
+Inc.",442AirportRd,Greenwood,MS,38930,N/A,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Amanda,Barbour,,53AveryCir,Jackson,MS,39211,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Troy,Johnston,,167GreenGlades,Ridgeland,MS,39157,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Heather,LadnerSmith,,606 Athletic Dr.,"Bay St Louis
+.",MS,39520,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Nicholas,Manley,,2470CumberlandDrive,Southhaven,MS,38672,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Mark,Garriga,,126HeronsCircle,Ridgeland,MS,39157,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,Micheal,Russ,,4023BoxwoodCir,Jackson,MS,39211,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."
+Individual,James,Pitts,,325 Belvedere Dr.,Pearl,MS,39208,Attorrney/ButlerSnow,5/16/2025,"100000
+, .","100000
+, ."

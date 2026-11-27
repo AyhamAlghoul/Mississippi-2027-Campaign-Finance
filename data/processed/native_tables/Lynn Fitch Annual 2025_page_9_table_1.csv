@@ -1,0 +1,185 @@
+Col0,Full Name,Col2,Col3,Col4,Col5,Col6,Col7,Col8,Col9,Col10,"Aggregate
+YTD"
+Source,First,Last,,Mailing Address,City,State,Zip,Occupation/Employer,Date,Amount,
+LLC,,,"Magnolia Gastroenterology
+Clinic, LLC",PO Box 6006,Corinth,MS,38835,N/A,11/25/2025,"160000
+, .","160000
+, ."
+Individual,John,Windsor,,PO Box 1860,Corinth,MS,38835,Attorney,11/25/2025,"25000
+.","25000
+."
+Individual,Charles,Copeland,,210 Geneve Blvd,Madison,MS,39110,Attorney / Self-employed,11/25/2025,"500000
+, .","500000
+, ."
+Individual,Randall,Long,,3201 North Madison St,Corinth,MS,38834,President / Long Distribution,11/25/2025,"50000
+.","50000
+."
+Individual,ME,Copeland,,1120 Independence Blvd,Flowood,MS,39232,Retired,11/25/2025,"250000
+, .","250000
+, ."
+Individual,Neil,Forbes,,119 Hidden Oaks Trail,Ridgeland,MS,39157,Principal / BDO Government Services,11/25/2025,"500000
+, .","500000
+, ."
+Individual,Avery,Forbes,,119 Hidden Oaks Trail,Ridgeland,MS,39157,Owner / 601 Yoga Collective,11/25/2025,"500000
+, .","500000
+, ."
+Individual,James,Herring,,232 E Semmes St,Canton,MS,39046,"Attorney / Herring, Long & Crews",11/25/2025,"250000
+, .","1000000
+, ."
+Individual,Bill,Dalton,,PO Box 1386,Corinth,MS,38835,Owner / Southern Pipe,11/25/2025,"25000
+.","25000
+."
+Individual,Scott,Hambleton,,175 Northshore Way,Madison,MS,39110,Physician / Molina Healthcare,11/25/2025,"25000
+.","25000
+."
+Individual,Marty,Davidson,,PO Box 3804,Meridian,MS,39303,Owner / Southern Pipe,11/25/2025,"100000
+, .","100000
+, ."
+Individual,Randy,James,,"217 W Capitol St., Ste 201",Jackson,MS,39201,Owner / Pruet Oil,11/25/2025,"150000
+, .","150000
+, ."
+LLC,,,"Pittman Howdeshell PLLC
+,",Post Office Drawer 17138,Hattiesburg,MS,39404,N/A,11/25/2025,"50000
+.","50000
+."
+Individual,Mark,Hickman,,2906 Normandy Place,Tusaloosa,AL,35406,President / Peco Foods,11/25/2025,"250000
+, .","250000
+, ."
+Individual,Leonard,Barrack,,120 Spinnaker Lane,Jupiter,FL,33477,Founding Partner / Barrack Rodos,11/25/2025,"1000000
+, .","2000000
+, ."
+Individual,Kenneth,Geno Jr,,103 Parkwood Garden St,Booneville,MS,38829,"Civil Engineer / Cook Coggin Engineers, Inc.",11/25/2025,"25000
+.","25000
+."
+Individual,Mark,Mavar,,1643 Brodie Rd,Biloxi,MS,39532,Owner / Biloxi Shrimp,11/25/2025,"100000
+, .","100000
+, ."
+Individual,Victor,Mavar,,PO Box 1910,Biloxi,MS,39533,Investor / Self-employed,11/25/2025,"25000
+.","25000
+."
+Individual,Victor,Mavar Jr,,PO Box 1910,Biloxi,MS,39533,Investor / Self-employed,11/25/2025,"25000
+.","25000
+."
+Individual,Chevis,Swetman,,1210 Beach Blvd,Biloxi,MS,39530,"Banker / The Peoples Bank Biloxi MS
+,",11/25/2025,"25000
+.","25000
+."
+Individual,"G Rimmer
+.",Covington Sr,,"1100 W Beach Boulevard
+Unit 501",Pass Christian,MS,39571,Principal / Covington Civil,11/25/2025,"500000
+, .","500000
+, ."
+Individual,John,Prather,,120 Afton Dr,Corinth,MS,38834,Physician / MHRC,11/25/2025,"50000
+.","50000
+."
+LLC,,,Pro Basketball LLC,119 Alcorn Drive,Corinth,MS,38834,N/A,11/25/2025,"50000
+.","50000
+."
+PAC,,,MMHA-PAC,"PO Box 320369
+1001 Airport Rd",Flowood,MS,39232,N/A,11/25/2025,"100000
+, .","100000
+, ."
+"Other:
+Interest
+Income",,,Origin Bank,1063 Highland Colony Parkway,Ridgeland,MS,39157,N/A,11/28/2025,"178893
+, .",
+Individual,Juantia,Kuhner,,158 Boisdore Ave,Pass Christian,MS,39571,Attorney / Hancock Whitney Bank,12/2/2025,"100000
+, .","100000
+, ."
+Individual,Loren,Monroe,,1513 Highwood Drive,McLean,VA,22101,Lobbyist / BGR,12/6/2025,"200000
+, .","200000
+, ."
+Individual,Guy,White,,136 Woodmont Way,Ridgeland,MS,39157,Owner / White Construction,12/8/2025,"500000
+, .","500000
+, ."
+Individual,Marshall,Bennett,,1803 Howard St,Jackson,MS,39202,Attorney / Wolf Popper LLP,12/8/2025,"50000
+.","75000
+."
+Individual,Shane,Spees,,2619 Northplace Drive,Tupelo,MS,38804,CEO / Northeast MS Medical Center,12/8/2025,"50000
+.","75000
+."
+LLC,,,"Bossier & Associates, PLLC",1520 North State Street,Jackson,MS,39202,N/A,12/8/2025,"100000
+, .","100000
+, ."
+Corporation,,,Island View Casino Resort,PO Box 1600,Gulfport,MS,39502,N/A,12/8/2025,"100000
+, .","100000
+, ."
+Corporation,,,"Eutaw Holding Company, Inc.",PO Box 36,Aberdeen,MS,39730,N/A,12/8/2025,"100000
+, .","100000
+, ."
+Individual,Trey,King,,PO Box 1423,Corinth,MS,38835,Owner / Pharmaceutical Services,12/9/2025,"50000
+.","50000
+."
+Individual,Phillip,Buffington Jr,,133 E Neoma Rd,Canton,MS,39046,Attorney / Balch and Bingham LLP,12/9/2025,"25000
+.","25000
+."
+Individual,John,Davidson,,2 Bridgemont Ln,Ridgeland,MS,39157,Attorney / Davison Bowie,12/9/2025,"500000
+, .","1000000
+, ."
+Individual,Marisa,Davidson,,2 Bridgemont Ln,Ridgeland,MS,39157,Constultant / Self-employed,12/9/2025,"500000
+, .","500000
+, ."
+LLC,,,"Songy, LLC",107 Covington Way,Madison,MS,39110,N/A,12/9/2025,"100000
+, .","100000
+, ."
+Individual,Jay,Bolin,,110 Harper St,Ridgeland,MS,39157,Attorney / Butler Snow,12/9/2025,"100000
+, .","200000
+, ."
+PAC,,,"Nationwide Mutual Insurance
+Company Political
+Action Committee",One Nationwide Plaza 1-32-301,Columbus,OH,43215,N/A,12/9/2025,"100000
+, .","100000
+, ."
+LLC,,,"Arkansas Public
+Safety Solutions LLC",204 Executive Ct Suite 110,Little Rock,AR,72205,N/A,12/9/2025,"50000
+.","50000
+."
+Corporation,,,Jackson Communications Inc,"309 Airport Road Suite A
+,",Pearl,MS,39208,N/A,12/9/2025,"50000
+.","50000
+."
+LLC,,,"Cascio Sanford
+Government Law Group, LLC",825 N President St,Jackson,MS,39202,N/A,12/9/2025,"50000
+.","50000
+."
+LLC,,,"Tower Loan of Mississippi LLC
+,",PO Box 320001,Flowood,MS,39232,N/A,12/9/2025,"100000
+, .","100000
+, ."
+Individual,William,Smith III,,4216 N Honeysuckle Lane,Jackson,MS,39211,General Counsel / UMMC,12/9/2025,"50000
+.","50000
+."
+Individual,David,Ayers,,"106 Oakhurst Trl
+.",Ridgeland,MS,39157,Attorney / Watkins & Eager,12/9/2025,"25000
+.","50000
+."
+Individual,Spence,Flatguard,,214 Silas Trace,Ridgeland,MS,39157,Attorney / Watkins & Eager,12/9/2025,"100000
+, .","100000
+, ."
+Corporation,,,Neel Schaffer,PO Box 22625,Jackson,MS,39225,N/A,12/9/2025,"100000
+, .","100000
+, ."
+PAC,,,"Mississippi Health Care
+Political Action Committee LLC",303 Brame Road,Ridgeland,MS,39157,N/A,12/9/2025,"250000
+, .","250000
+, ."
+Corporation,,,Gold N Guns Inc,579 Highway 51 Ste B,Ridgeland,MS,39157,N/A,12/9/2025,"50000
+.","50000
+."
+PAC,,,MAE-PAC,1657 Mcfarland Blvd N Ste G3e,Tuscaloosa,AL,35406,N/A,12/9/2025,"100000
+, .","100000
+, ."
+PAC,,,MANAPAC,"1022 Highland Colony Pkwy
+Suite 101",Ridgeland,MS,39157,N/A,12/9/2025,"100000
+, .","100000
+, ."
+PAC,,,Mississippi Tourism PAC,PO Box 2745,Madison,MS,39130,N/A,12/9/2025,"100000
+, .","100000
+, ."
+Individual,David,Marsh III,,4053 Boxwood Circle,Jackson,MS,39211,President / Benchmark Construction Corporation,12/9/2025,"100000
+, .","100000
+, ."
+Individual,Jan,Collins,,416 Woodland Hills Court,Madison,MS,39110,"Executive Director /
+Madison County Business League & Foundation",12/9/2025,"25000
+.","25000
+."
