@@ -1,0 +1,9 @@
+candidate,report_year,reported_contributions,transaction_count,extracted_contributions,difference,status
+Andy Gipson,2024,124489.44,94.0,124489.44,0.00,reconciled
+Andy Gipson,2025,69723.75,24.0,69723.75,0.00,reconciled
+Lynn Fitch,2024,1282831.90,,,,not_extracted
+Lynn Fitch,2025,1605222.19,448.0,1605222.19,0.00,reconciled
+Philip Gunn,2024,32415.78,,,,not_extracted
+Philip Gunn,2025,84390.74,,,,not_extracted
+Shad White,2024,1145107.79,,,,not_extracted
+Shad White,2025,1048679.08,766.0,1048679.08,0.00,reconciled
