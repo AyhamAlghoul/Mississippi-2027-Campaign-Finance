@@ -1,0 +1,167 @@
+from pathlib import Path
+from decimal import Decimal
+from datetime import datetime
+import pandas as pd
+import re
+
+project_root = Path(__file__).resolve().parent.parent
+processed_folder = project_root / "data" / "processed"
+
+input_folder = processed_folder / "grid_transactions_v3"
+output_folder = processed_folder / "financial_review"
+
+output_folder.mkdir(parents=True, exist_ok=True)
+
+financial_fields = [
+    "contribution_date",
+    "amount",
+    "aggregate_ytd"
+]
+
+
+def parse_amount(value):
+
+    value = str(value).strip()
+
+    if not value:
+        return None
+
+    pattern = (
+        r"-?\$?(?:\d{1,3}(?:,\d{3})+|\d+)"
+        r"\.\d{2}"
+    )
+
+    if re.fullmatch(pattern, value):
+
+        return Decimal(
+            value.replace(",", "").replace("$", "")
+        )
+
+    return None
+
+
+def parse_date(value):
+
+    value = str(value).strip()
+
+    if not re.fullmatch(
+        r"\d{1,2}/\d{1,2}/\d{4}", value
+    ):
+        return None
+
+    try:
+        return datetime.strptime(
+            value, "%m/%d/%Y"
+        ).date()
+
+    except ValueError:
+        return None
+
+
+def parse_value(value, field):
+
+    if field == "contribution_date":
+        return parse_date(value)
+
+    return parse_amount(value)
+
+
+def assess_value(original, refined, field, status):
+
+    if status == "blacked_out":
+
+        if field == "aggregate_ytd":
+            return "verify_redaction"
+
+        return "unexpected_redaction"
+
+    original_parsed = parse_value(original, field)
+    refined_parsed = parse_value(refined, field)
+
+    if original_parsed is None and refined_parsed is None:
+        return "both_invalid"
+
+    if original_parsed is None:
+        return "original_invalid"
+
+    if refined_parsed is None:
+        return "refined_invalid"
+
+    if original_parsed != refined_parsed:
+        return "values_disagree"
+
+    if field != "contribution_date":
+
+        if original_parsed < 0:
+            return "negative_amount_review"
+
+    return "agreement"
+
+
+results = []
+
+for csv_path in sorted(input_folder.glob("*_refined.csv")):
+
+    df = pd.read_csv(
+        csv_path,
+        dtype=str,
+        keep_default_na=False
+    )
+
+    for _, row in df.iterrows():
+
+        if row["row_type"] == "header":
+            continue
+
+        for field in financial_fields:
+
+            original = row[field]
+            refined = row[f"{field}_refined"]
+            status = row[f"{field}_ocr_status"]
+
+            review_status = assess_value(
+                original,
+                refined,
+                field,
+                status
+            )
+
+            results.append({
+                "source_image": row["source_image"],
+                "source_row": row["source_row"],
+                "field": field,
+                "original_value": original,
+                "refined_value": refined,
+                "ocr_status": status,
+                "review_status": review_status,
+                "verified_value": "",
+                "review_notes": ""
+            })
+
+audit = pd.DataFrame(results)
+
+review_queue = audit.loc[
+    audit["review_status"] != "agreement"
+].copy()
+
+audit.to_csv(
+    output_folder / "financial_value_assessment.csv",
+    index=False
+)
+
+review_queue.to_csv(
+    output_folder / "financial_review_queue.csv",
+    index=False
+)
+
+print("\nReview status summary:")
+print(audit["review_status"].value_counts())
+
+print("\nReview status by field:")
+print(pd.crosstab(
+    audit["field"],
+    audit["review_status"]
+))
+
+print("\nTotal cells assessed:", len(audit))
+print("Cells requiring review:", len(review_queue))
