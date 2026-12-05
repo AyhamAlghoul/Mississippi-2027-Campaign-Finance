@@ -13,8 +13,8 @@ pytesseract.pytesseract.tesseract_cmd = (
 project_root = Path(__file__).resolve().parent.parent
 processed_folder = project_root / "data" / "processed"
 image_folder = processed_folder / "normalized_pages"
-boundary_folder = processed_folder / "table_boundaries"
-output_folder = processed_folder / "grid_transactions_V2"
+boundary_folder = processed_folder / "table_boundaries_batch"
+output_folder = processed_folder / "grid_transactions_batch"
 
 output_folder.mkdir(parents=True, exist_ok=True)
 
@@ -52,11 +52,52 @@ white_columns = [
     "amount",
     "aggregate_ytd"
 ]
+exceptional_columns = [
+    "contributor_type",
+    "donor_name",
+    "street_address",
+    "city",
+    "state",
+    "zip_code",
+    "occupation_employer",
+    "contribution_date",
+    "amount",
+    "aggregate_ytd",
+    "receipt_type"
+]
 
-test_pages = {
-    "Lynn Fitch_2024_page_3": fitch_columns,
-    "Shad White_2024_page_3": white_columns
-}
+inventory = pd.read_csv(
+    boundary_folder / "boundary_inventory.csv"
+)
+
+test_pages = {}
+
+for row in inventory.itertuples(index=False):
+
+    if row.status != "passed_structure_check":
+        raise ValueError(
+            f"Unresolved boundaries: {row.image}"
+        )
+
+    if row.image == "Lynn Fitch_2024_page_18":
+
+        test_pages[row.image] = exceptional_columns
+
+    elif row.candidate == "Lynn Fitch":
+
+        test_pages[row.image] = fitch_columns
+
+    elif row.candidate == "Shad White":
+
+        test_pages[row.image] = white_columns
+
+    else:
+
+        raise ValueError(
+            f"Unknown layout: {row.image}"
+        )
+
+print(f"Pages selected: {len(test_pages)}")
 
 
 def get_boundaries(stem, boundary_type):

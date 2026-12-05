@@ -1,17 +1,31 @@
 from pathlib import Path
 import cv2
 import numpy as np
+import pandas as pd
 
 project_root = Path(__file__).resolve().parent.parent
 processed_folder = project_root / "data" / "processed"
 input_folder = processed_folder / "normalized_pages"
-output_folder = processed_folder / "table_diagnostics"
+output_folder = processed_folder / "table_diagnostics_batch"
 
 output_folder.mkdir(parents=True, exist_ok=True)
 
-test_images = [
-    "Lynn Fitch_2024_page_3.png",  "Shad White_2024_page_3.png",
-    "Philip Gunn_2024_page_5.png", "Philip Gunn_2025_page_5.png"]
+classification = pd.read_csv(
+    processed_folder / "scanned_classification.csv"
+)
+
+selected_pages = classification.loc[
+    (classification["page_type"] == "contributions") &
+    (
+        classification["image_file"].str.startswith(
+            ("Lynn Fitch_", "Shad White_")
+        )
+    )
+]
+
+test_images = selected_pages["image_file"].tolist()
+
+print(f"Contribution pages selected: {len(test_images)}")
 
 
 def detect_gridlines(image):
@@ -39,7 +53,7 @@ def detect_gridlines(image):
         horizontal_lines,vertical_lines)
     return horizontal_lines, vertical_lines, grid
 
-
+inventory= []
 for filename in test_images:
 
     image_path = input_folder / filename
@@ -70,9 +84,30 @@ for filename in test_images:
 
     cv2.imwrite(str(output_folder / f"{stem}_overlay.png"),overlay)
 
+    inventory.append({
+    "image_file": filename,
+    "status": "processed",
+    "image_width": image.shape[1],
+    "image_height": image.shape[0],
+    "horizontal_pixels": np.count_nonzero(horizontal),
+    "vertical_pixels": np.count_nonzero(vertical)})
+    
     print(f"Processed: {filename}")
     print(f"Horizontal pixels: {np.count_nonzero(horizontal)}")
     print(f"Vertical pixels: {np.count_nonzero(vertical)}")
     print()
 
 print("Table diagnostics completed.")
+
+inventory_df = pd.DataFrame(inventory)
+
+inventory_df.to_csv(
+    output_folder / "gridline_inventory.csv",
+    index=False
+)
+
+print("\nProcessing summary:")
+print(inventory_df["status"].value_counts())
+
+print(f"\nTotal selected pages: {len(test_images)}")
+print(f"Total inventoried pages: {len(inventory_df)}")
